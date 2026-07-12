@@ -1,0 +1,30 @@
+{
+  "id": "marketing-copy-generator",
+  "title": "Marketing Copy Generator App",
+  "industry": "Media, Content & Creative",
+  "industryId": "media-content-creative",
+  "specialization": "Marketing Copy Generator",
+  "sourcePlatformGroup": "media-content-platform",
+  "sources": [
+    "AIAdCopyCreativeGenerator",
+    "AINewsletterGenerator",
+    "AISlideDeckGenerator",
+    "AiMarketingCopyGenerator"
+  ],
+  "featureCount": 160,
+  "candidateFeatureCount": 231,
+  "eliminatedSimilarFeatures": 71,
+  "evidenceCount": 521,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 4,
+    "seededTables": 37,
+    "seededRows": 555
+  },
+  "visibleFeatureCount": 31,
+  "featureVisibilityMode": "seeded-or-ai"
+}
