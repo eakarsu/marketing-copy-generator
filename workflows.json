@@ -1,0 +1,1951 @@
+{
+  "version": 1,
+  "appId": "marketing-copy-generator",
+  "workflows": [
+    {
+      "id": "request-intake",
+      "title": "A B Tests Request Intake",
+      "description": "Manage request intake for A B Tests within Marketing Copy Generator, with explicit ownership, due dates, state transitions, and audit history.",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "subject",
+          "label": "A B Tests Subject",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Operational Notes",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "draft",
+        "submitted",
+        "triage",
+        "accepted",
+        "rejected"
+      ],
+      "transitions": [
+        {
+          "id": "submit",
+          "label": "Submit Request",
+          "from": [
+            "draft"
+          ],
+          "to": "submitted"
+        },
+        {
+          "id": "triage",
+          "label": "Start Triage",
+          "from": [
+            "submitted"
+          ],
+          "to": "triage"
+        },
+        {
+          "id": "accept",
+          "label": "Accept Request",
+          "from": [
+            "triage"
+          ],
+          "to": "accepted"
+        },
+        {
+          "id": "reject",
+          "label": "Reject Request",
+          "from": [
+            "submitted",
+            "triage"
+          ],
+          "to": "rejected"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "request-intake-001",
+          "state": "draft",
+          "reference": "MARKETING--0001",
+          "subject": "A B Tests — North Region — North Region",
+          "owner": "Avery Morgan",
+          "priority": "Low",
+          "dueDate": "2026-08-01",
+          "notes": "Demo request intake record for north region; verify evidence and next action before completion. — North Region"
+        },
+        {
+          "id": "request-intake-002",
+          "state": "draft",
+          "reference": "MARKETING--0002",
+          "subject": "A B Tests — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "priority": "Medium",
+          "dueDate": "2026-08-04",
+          "notes": "Demo request intake record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+        },
+        {
+          "id": "request-intake-003",
+          "state": "draft",
+          "reference": "MARKETING--0003",
+          "subject": "A B Tests — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "priority": "High",
+          "dueDate": "2026-08-07",
+          "notes": "Demo request intake record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+        },
+        {
+          "id": "request-intake-004",
+          "state": "draft",
+          "reference": "MARKETING--0004",
+          "subject": "A B Tests — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "priority": "Critical",
+          "dueDate": "2026-08-10",
+          "notes": "Demo request intake record for priority queue; verify evidence and next action before completion. — Priority Queue"
+        },
+        {
+          "id": "request-intake-005",
+          "state": "draft",
+          "reference": "MARKETING--0005",
+          "subject": "A B Tests — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "priority": "Low",
+          "dueDate": "2026-08-13",
+          "notes": "Demo request intake record for operations review; verify evidence and next action before completion. — Operations Review"
+        },
+        {
+          "id": "request-intake-006",
+          "state": "draft",
+          "reference": "MARKETING--0006",
+          "subject": "A B Tests — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "priority": "Medium",
+          "dueDate": "2026-08-16",
+          "notes": "Demo request intake record for customer request; verify evidence and next action before completion. — Customer Request"
+        },
+        {
+          "id": "request-intake-007",
+          "state": "draft",
+          "reference": "MARKETING--0007",
+          "subject": "A B Tests — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "priority": "High",
+          "dueDate": "2026-08-19",
+          "notes": "Demo request intake record for compliance check; verify evidence and next action before completion. — Compliance Check"
+        },
+        {
+          "id": "request-intake-008",
+          "state": "draft",
+          "reference": "MARKETING--0008",
+          "subject": "A B Tests — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "priority": "Critical",
+          "dueDate": "2026-08-22",
+          "notes": "Demo request intake record for service window; verify evidence and next action before completion. — Service Window"
+        },
+        {
+          "id": "request-intake-009",
+          "state": "draft",
+          "reference": "MARKETING--0009",
+          "subject": "A B Tests — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "priority": "Low",
+          "dueDate": "2026-08-25",
+          "notes": "Demo request intake record for quality sample; verify evidence and next action before completion. — Quality Sample"
+        },
+        {
+          "id": "request-intake-010",
+          "state": "draft",
+          "reference": "MARKETING--0010",
+          "subject": "A B Tests — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "priority": "Medium",
+          "dueDate": "2026-08-28",
+          "notes": "Demo request intake record for management review; verify evidence and next action before completion. — Management Review"
+        },
+        {
+          "id": "request-intake-011",
+          "state": "draft",
+          "reference": "MARKETING--0011",
+          "subject": "A B Tests — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "priority": "High",
+          "dueDate": "2026-08-31",
+          "notes": "Demo request intake record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+        },
+        {
+          "id": "request-intake-012",
+          "state": "draft",
+          "reference": "MARKETING--0012",
+          "subject": "A B Tests — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "priority": "Critical",
+          "dueDate": "2026-09-03",
+          "notes": "Demo request intake record for evidence package; verify evidence and next action before completion. — Evidence Package"
+        },
+        {
+          "id": "request-intake-013",
+          "state": "draft",
+          "reference": "MARKETING--0013",
+          "subject": "A B Tests — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "priority": "Low",
+          "dueDate": "2026-09-06",
+          "notes": "Demo request intake record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+        },
+        {
+          "id": "request-intake-014",
+          "state": "draft",
+          "reference": "MARKETING--0014",
+          "subject": "A B Tests — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "priority": "Medium",
+          "dueDate": "2026-09-09",
+          "notes": "Demo request intake record for performance review; verify evidence and next action before completion. — Performance Review"
+        },
+        {
+          "id": "request-intake-015",
+          "state": "draft",
+          "reference": "MARKETING--0015",
+          "subject": "A B Tests — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "priority": "High",
+          "dueDate": "2026-09-12",
+          "notes": "Demo request intake record for final verification; verify evidence and next action before completion. — Final Verification"
+        }
+      ]
+    },
+    {
+      "id": "operations-queue",
+      "title": "Ab Variation Operations Queue",
+      "description": "Manage operations queue for Ab Variation within Marketing Copy Generator, with explicit ownership, due dates, state transitions, and audit history.",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "subject",
+          "label": "Ab Variation Subject",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Operational Notes",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "queued",
+        "assigned",
+        "in-progress",
+        "blocked",
+        "complete"
+      ],
+      "transitions": [
+        {
+          "id": "assign",
+          "label": "Assign Work",
+          "from": [
+            "queued"
+          ],
+          "to": "assigned"
+        },
+        {
+          "id": "start",
+          "label": "Start Work",
+          "from": [
+            "assigned"
+          ],
+          "to": "in-progress"
+        },
+        {
+          "id": "block",
+          "label": "Record Blocker",
+          "from": [
+            "assigned",
+            "in-progress"
+          ],
+          "to": "blocked"
+        },
+        {
+          "id": "complete",
+          "label": "Complete Work",
+          "from": [
+            "in-progress",
+            "blocked"
+          ],
+          "to": "complete"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "operations-queue-001",
+          "state": "queued",
+          "reference": "MARKETING--0001",
+          "subject": "Ab Variation — North Region — North Region",
+          "owner": "Avery Morgan",
+          "priority": "Low",
+          "dueDate": "2026-08-01",
+          "notes": "Demo operations queue record for north region; verify evidence and next action before completion. — North Region"
+        },
+        {
+          "id": "operations-queue-002",
+          "state": "queued",
+          "reference": "MARKETING--0002",
+          "subject": "Ab Variation — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "priority": "Medium",
+          "dueDate": "2026-08-04",
+          "notes": "Demo operations queue record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+        },
+        {
+          "id": "operations-queue-003",
+          "state": "queued",
+          "reference": "MARKETING--0003",
+          "subject": "Ab Variation — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "priority": "High",
+          "dueDate": "2026-08-07",
+          "notes": "Demo operations queue record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+        },
+        {
+          "id": "operations-queue-004",
+          "state": "queued",
+          "reference": "MARKETING--0004",
+          "subject": "Ab Variation — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "priority": "Critical",
+          "dueDate": "2026-08-10",
+          "notes": "Demo operations queue record for priority queue; verify evidence and next action before completion. — Priority Queue"
+        },
+        {
+          "id": "operations-queue-005",
+          "state": "queued",
+          "reference": "MARKETING--0005",
+          "subject": "Ab Variation — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "priority": "Low",
+          "dueDate": "2026-08-13",
+          "notes": "Demo operations queue record for operations review; verify evidence and next action before completion. — Operations Review"
+        },
+        {
+          "id": "operations-queue-006",
+          "state": "queued",
+          "reference": "MARKETING--0006",
+          "subject": "Ab Variation — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "priority": "Medium",
+          "dueDate": "2026-08-16",
+          "notes": "Demo operations queue record for customer request; verify evidence and next action before completion. — Customer Request"
+        },
+        {
+          "id": "operations-queue-007",
+          "state": "queued",
+          "reference": "MARKETING--0007",
+          "subject": "Ab Variation — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "priority": "High",
+          "dueDate": "2026-08-19",
+          "notes": "Demo operations queue record for compliance check; verify evidence and next action before completion. — Compliance Check"
+        },
+        {
+          "id": "operations-queue-008",
+          "state": "queued",
+          "reference": "MARKETING--0008",
+          "subject": "Ab Variation — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "priority": "Critical",
+          "dueDate": "2026-08-22",
+          "notes": "Demo operations queue record for service window; verify evidence and next action before completion. — Service Window"
+        },
+        {
+          "id": "operations-queue-009",
+          "state": "queued",
+          "reference": "MARKETING--0009",
+          "subject": "Ab Variation — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "priority": "Low",
+          "dueDate": "2026-08-25",
+          "notes": "Demo operations queue record for quality sample; verify evidence and next action before completion. — Quality Sample"
+        },
+        {
+          "id": "operations-queue-010",
+          "state": "queued",
+          "reference": "MARKETING--0010",
+          "subject": "Ab Variation — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "priority": "Medium",
+          "dueDate": "2026-08-28",
+          "notes": "Demo operations queue record for management review; verify evidence and next action before completion. — Management Review"
+        },
+        {
+          "id": "operations-queue-011",
+          "state": "queued",
+          "reference": "MARKETING--0011",
+          "subject": "Ab Variation — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "priority": "High",
+          "dueDate": "2026-08-31",
+          "notes": "Demo operations queue record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+        },
+        {
+          "id": "operations-queue-012",
+          "state": "queued",
+          "reference": "MARKETING--0012",
+          "subject": "Ab Variation — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "priority": "Critical",
+          "dueDate": "2026-09-03",
+          "notes": "Demo operations queue record for evidence package; verify evidence and next action before completion. — Evidence Package"
+        },
+        {
+          "id": "operations-queue-013",
+          "state": "queued",
+          "reference": "MARKETING--0013",
+          "subject": "Ab Variation — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "priority": "Low",
+          "dueDate": "2026-09-06",
+          "notes": "Demo operations queue record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+        },
+        {
+          "id": "operations-queue-014",
+          "state": "queued",
+          "reference": "MARKETING--0014",
+          "subject": "Ab Variation — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "priority": "Medium",
+          "dueDate": "2026-09-09",
+          "notes": "Demo operations queue record for performance review; verify evidence and next action before completion. — Performance Review"
+        },
+        {
+          "id": "operations-queue-015",
+          "state": "queued",
+          "reference": "MARKETING--0015",
+          "subject": "Ab Variation — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "priority": "High",
+          "dueDate": "2026-09-12",
+          "notes": "Demo operations queue record for final verification; verify evidence and next action before completion. — Final Verification"
+        }
+      ]
+    },
+    {
+      "id": "quality-review",
+      "title": "Abtests Quality Review",
+      "description": "Manage quality review for Abtests within Marketing Copy Generator, with explicit ownership, due dates, state transitions, and audit history.",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "subject",
+          "label": "Abtests Subject",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Operational Notes",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "pending",
+        "reviewing",
+        "changes-required",
+        "verified",
+        "closed"
+      ],
+      "transitions": [
+        {
+          "id": "review",
+          "label": "Begin Review",
+          "from": [
+            "pending"
+          ],
+          "to": "reviewing"
+        },
+        {
+          "id": "request-changes",
+          "label": "Request Changes",
+          "from": [
+            "reviewing"
+          ],
+          "to": "changes-required"
+        },
+        {
+          "id": "verify",
+          "label": "Verify Result",
+          "from": [
+            "reviewing",
+            "changes-required"
+          ],
+          "to": "verified"
+        },
+        {
+          "id": "close",
+          "label": "Close Review",
+          "from": [
+            "verified"
+          ],
+          "to": "closed"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "quality-review-001",
+          "state": "pending",
+          "reference": "MARKETING--0001",
+          "subject": "Abtests — North Region — North Region",
+          "owner": "Avery Morgan",
+          "priority": "Low",
+          "dueDate": "2026-08-01",
+          "notes": "Demo quality review record for north region; verify evidence and next action before completion. — North Region"
+        },
+        {
+          "id": "quality-review-002",
+          "state": "pending",
+          "reference": "MARKETING--0002",
+          "subject": "Abtests — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "priority": "Medium",
+          "dueDate": "2026-08-04",
+          "notes": "Demo quality review record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+        },
+        {
+          "id": "quality-review-003",
+          "state": "pending",
+          "reference": "MARKETING--0003",
+          "subject": "Abtests — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "priority": "High",
+          "dueDate": "2026-08-07",
+          "notes": "Demo quality review record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+        },
+        {
+          "id": "quality-review-004",
+          "state": "pending",
+          "reference": "MARKETING--0004",
+          "subject": "Abtests — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "priority": "Critical",
+          "dueDate": "2026-08-10",
+          "notes": "Demo quality review record for priority queue; verify evidence and next action before completion. — Priority Queue"
+        },
+        {
+          "id": "quality-review-005",
+          "state": "pending",
+          "reference": "MARKETING--0005",
+          "subject": "Abtests — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "priority": "Low",
+          "dueDate": "2026-08-13",
+          "notes": "Demo quality review record for operations review; verify evidence and next action before completion. — Operations Review"
+        },
+        {
+          "id": "quality-review-006",
+          "state": "pending",
+          "reference": "MARKETING--0006",
+          "subject": "Abtests — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "priority": "Medium",
+          "dueDate": "2026-08-16",
+          "notes": "Demo quality review record for customer request; verify evidence and next action before completion. — Customer Request"
+        },
+        {
+          "id": "quality-review-007",
+          "state": "pending",
+          "reference": "MARKETING--0007",
+          "subject": "Abtests — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "priority": "High",
+          "dueDate": "2026-08-19",
+          "notes": "Demo quality review record for compliance check; verify evidence and next action before completion. — Compliance Check"
+        },
+        {
+          "id": "quality-review-008",
+          "state": "pending",
+          "reference": "MARKETING--0008",
+          "subject": "Abtests — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "priority": "Critical",
+          "dueDate": "2026-08-22",
+          "notes": "Demo quality review record for service window; verify evidence and next action before completion. — Service Window"
+        },
+        {
+          "id": "quality-review-009",
+          "state": "pending",
+          "reference": "MARKETING--0009",
+          "subject": "Abtests — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "priority": "Low",
+          "dueDate": "2026-08-25",
+          "notes": "Demo quality review record for quality sample; verify evidence and next action before completion. — Quality Sample"
+        },
+        {
+          "id": "quality-review-010",
+          "state": "pending",
+          "reference": "MARKETING--0010",
+          "subject": "Abtests — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "priority": "Medium",
+          "dueDate": "2026-08-28",
+          "notes": "Demo quality review record for management review; verify evidence and next action before completion. — Management Review"
+        },
+        {
+          "id": "quality-review-011",
+          "state": "pending",
+          "reference": "MARKETING--0011",
+          "subject": "Abtests — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "priority": "High",
+          "dueDate": "2026-08-31",
+          "notes": "Demo quality review record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+        },
+        {
+          "id": "quality-review-012",
+          "state": "pending",
+          "reference": "MARKETING--0012",
+          "subject": "Abtests — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "priority": "Critical",
+          "dueDate": "2026-09-03",
+          "notes": "Demo quality review record for evidence package; verify evidence and next action before completion. — Evidence Package"
+        },
+        {
+          "id": "quality-review-013",
+          "state": "pending",
+          "reference": "MARKETING--0013",
+          "subject": "Abtests — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "priority": "Low",
+          "dueDate": "2026-09-06",
+          "notes": "Demo quality review record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+        },
+        {
+          "id": "quality-review-014",
+          "state": "pending",
+          "reference": "MARKETING--0014",
+          "subject": "Abtests — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "priority": "Medium",
+          "dueDate": "2026-09-09",
+          "notes": "Demo quality review record for performance review; verify evidence and next action before completion. — Performance Review"
+        },
+        {
+          "id": "quality-review-015",
+          "state": "pending",
+          "reference": "MARKETING--0015",
+          "subject": "Abtests — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "priority": "High",
+          "dueDate": "2026-09-12",
+          "notes": "Demo quality review record for final verification; verify evidence and next action before completion. — Final Verification"
+        }
+      ]
+    },
+    {
+      "id": "risk-assessment",
+      "title": "Action Risk Assessment",
+      "description": "Manage risk assessment for Action within Marketing Copy Generator, with explicit ownership, due dates, state transitions, and audit history.",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "subject",
+          "label": "Action Subject",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Operational Notes",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "identified",
+        "assessing",
+        "mitigating",
+        "accepted",
+        "closed"
+      ],
+      "transitions": [
+        {
+          "id": "assess",
+          "label": "Assess Risk",
+          "from": [
+            "identified"
+          ],
+          "to": "assessing"
+        },
+        {
+          "id": "mitigate",
+          "label": "Plan Mitigation",
+          "from": [
+            "assessing"
+          ],
+          "to": "mitigating"
+        },
+        {
+          "id": "accept",
+          "label": "Accept Risk",
+          "from": [
+            "assessing",
+            "mitigating"
+          ],
+          "to": "accepted"
+        },
+        {
+          "id": "close",
+          "label": "Close Risk",
+          "from": [
+            "accepted"
+          ],
+          "to": "closed"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "risk-assessment-001",
+          "state": "identified",
+          "reference": "MARKETING--0001",
+          "subject": "Action — North Region — North Region",
+          "owner": "Avery Morgan",
+          "priority": "Low",
+          "dueDate": "2026-08-01",
+          "notes": "Demo risk assessment record for north region; verify evidence and next action before completion. — North Region"
+        },
+        {
+          "id": "risk-assessment-002",
+          "state": "identified",
+          "reference": "MARKETING--0002",
+          "subject": "Action — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "priority": "Medium",
+          "dueDate": "2026-08-04",
+          "notes": "Demo risk assessment record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+        },
+        {
+          "id": "risk-assessment-003",
+          "state": "identified",
+          "reference": "MARKETING--0003",
+          "subject": "Action — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "priority": "High",
+          "dueDate": "2026-08-07",
+          "notes": "Demo risk assessment record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+        },
+        {
+          "id": "risk-assessment-004",
+          "state": "identified",
+          "reference": "MARKETING--0004",
+          "subject": "Action — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "priority": "Critical",
+          "dueDate": "2026-08-10",
+          "notes": "Demo risk assessment record for priority queue; verify evidence and next action before completion. — Priority Queue"
+        },
+        {
+          "id": "risk-assessment-005",
+          "state": "identified",
+          "reference": "MARKETING--0005",
+          "subject": "Action — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "priority": "Low",
+          "dueDate": "2026-08-13",
+          "notes": "Demo risk assessment record for operations review; verify evidence and next action before completion. — Operations Review"
+        },
+        {
+          "id": "risk-assessment-006",
+          "state": "identified",
+          "reference": "MARKETING--0006",
+          "subject": "Action — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "priority": "Medium",
+          "dueDate": "2026-08-16",
+          "notes": "Demo risk assessment record for customer request; verify evidence and next action before completion. — Customer Request"
+        },
+        {
+          "id": "risk-assessment-007",
+          "state": "identified",
+          "reference": "MARKETING--0007",
+          "subject": "Action — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "priority": "High",
+          "dueDate": "2026-08-19",
+          "notes": "Demo risk assessment record for compliance check; verify evidence and next action before completion. — Compliance Check"
+        },
+        {
+          "id": "risk-assessment-008",
+          "state": "identified",
+          "reference": "MARKETING--0008",
+          "subject": "Action — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "priority": "Critical",
+          "dueDate": "2026-08-22",
+          "notes": "Demo risk assessment record for service window; verify evidence and next action before completion. — Service Window"
+        },
+        {
+          "id": "risk-assessment-009",
+          "state": "identified",
+          "reference": "MARKETING--0009",
+          "subject": "Action — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "priority": "Low",
+          "dueDate": "2026-08-25",
+          "notes": "Demo risk assessment record for quality sample; verify evidence and next action before completion. — Quality Sample"
+        },
+        {
+          "id": "risk-assessment-010",
+          "state": "identified",
+          "reference": "MARKETING--0010",
+          "subject": "Action — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "priority": "Medium",
+          "dueDate": "2026-08-28",
+          "notes": "Demo risk assessment record for management review; verify evidence and next action before completion. — Management Review"
+        },
+        {
+          "id": "risk-assessment-011",
+          "state": "identified",
+          "reference": "MARKETING--0011",
+          "subject": "Action — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "priority": "High",
+          "dueDate": "2026-08-31",
+          "notes": "Demo risk assessment record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+        },
+        {
+          "id": "risk-assessment-012",
+          "state": "identified",
+          "reference": "MARKETING--0012",
+          "subject": "Action — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "priority": "Critical",
+          "dueDate": "2026-09-03",
+          "notes": "Demo risk assessment record for evidence package; verify evidence and next action before completion. — Evidence Package"
+        },
+        {
+          "id": "risk-assessment-013",
+          "state": "identified",
+          "reference": "MARKETING--0013",
+          "subject": "Action — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "priority": "Low",
+          "dueDate": "2026-09-06",
+          "notes": "Demo risk assessment record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+        },
+        {
+          "id": "risk-assessment-014",
+          "state": "identified",
+          "reference": "MARKETING--0014",
+          "subject": "Action — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "priority": "Medium",
+          "dueDate": "2026-09-09",
+          "notes": "Demo risk assessment record for performance review; verify evidence and next action before completion. — Performance Review"
+        },
+        {
+          "id": "risk-assessment-015",
+          "state": "identified",
+          "reference": "MARKETING--0015",
+          "subject": "Action — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "priority": "High",
+          "dueDate": "2026-09-12",
+          "notes": "Demo risk assessment record for final verification; verify evidence and next action before completion. — Final Verification"
+        }
+      ]
+    },
+    {
+      "id": "evidence-management",
+      "title": "Activate Evidence Management",
+      "description": "Manage evidence management for Activate within Marketing Copy Generator, with explicit ownership, due dates, state transitions, and audit history.",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "subject",
+          "label": "Activate Subject",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Operational Notes",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "requested",
+        "collected",
+        "reviewing",
+        "verified",
+        "archived"
+      ],
+      "transitions": [
+        {
+          "id": "collect",
+          "label": "Collect Evidence",
+          "from": [
+            "requested"
+          ],
+          "to": "collected"
+        },
+        {
+          "id": "review",
+          "label": "Review Evidence",
+          "from": [
+            "collected"
+          ],
+          "to": "reviewing"
+        },
+        {
+          "id": "verify",
+          "label": "Verify Evidence",
+          "from": [
+            "reviewing"
+          ],
+          "to": "verified"
+        },
+        {
+          "id": "archive",
+          "label": "Archive Evidence",
+          "from": [
+            "verified"
+          ],
+          "to": "archived"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "evidence-management-001",
+          "state": "requested",
+          "reference": "MARKETING--0001",
+          "subject": "Activate — North Region — North Region",
+          "owner": "Avery Morgan",
+          "priority": "Low",
+          "dueDate": "2026-08-01",
+          "notes": "Demo evidence management record for north region; verify evidence and next action before completion. — North Region"
+        },
+        {
+          "id": "evidence-management-002",
+          "state": "requested",
+          "reference": "MARKETING--0002",
+          "subject": "Activate — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "priority": "Medium",
+          "dueDate": "2026-08-04",
+          "notes": "Demo evidence management record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+        },
+        {
+          "id": "evidence-management-003",
+          "state": "requested",
+          "reference": "MARKETING--0003",
+          "subject": "Activate — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "priority": "High",
+          "dueDate": "2026-08-07",
+          "notes": "Demo evidence management record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+        },
+        {
+          "id": "evidence-management-004",
+          "state": "requested",
+          "reference": "MARKETING--0004",
+          "subject": "Activate — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "priority": "Critical",
+          "dueDate": "2026-08-10",
+          "notes": "Demo evidence management record for priority queue; verify evidence and next action before completion. — Priority Queue"
+        },
+        {
+          "id": "evidence-management-005",
+          "state": "requested",
+          "reference": "MARKETING--0005",
+          "subject": "Activate — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "priority": "Low",
+          "dueDate": "2026-08-13",
+          "notes": "Demo evidence management record for operations review; verify evidence and next action before completion. — Operations Review"
+        },
+        {
+          "id": "evidence-management-006",
+          "state": "requested",
+          "reference": "MARKETING--0006",
+          "subject": "Activate — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "priority": "Medium",
+          "dueDate": "2026-08-16",
+          "notes": "Demo evidence management record for customer request; verify evidence and next action before completion. — Customer Request"
+        },
+        {
+          "id": "evidence-management-007",
+          "state": "requested",
+          "reference": "MARKETING--0007",
+          "subject": "Activate — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "priority": "High",
+          "dueDate": "2026-08-19",
+          "notes": "Demo evidence management record for compliance check; verify evidence and next action before completion. — Compliance Check"
+        },
+        {
+          "id": "evidence-management-008",
+          "state": "requested",
+          "reference": "MARKETING--0008",
+          "subject": "Activate — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "priority": "Critical",
+          "dueDate": "2026-08-22",
+          "notes": "Demo evidence management record for service window; verify evidence and next action before completion. — Service Window"
+        },
+        {
+          "id": "evidence-management-009",
+          "state": "requested",
+          "reference": "MARKETING--0009",
+          "subject": "Activate — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "priority": "Low",
+          "dueDate": "2026-08-25",
+          "notes": "Demo evidence management record for quality sample; verify evidence and next action before completion. — Quality Sample"
+        },
+        {
+          "id": "evidence-management-010",
+          "state": "requested",
+          "reference": "MARKETING--0010",
+          "subject": "Activate — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "priority": "Medium",
+          "dueDate": "2026-08-28",
+          "notes": "Demo evidence management record for management review; verify evidence and next action before completion. — Management Review"
+        },
+        {
+          "id": "evidence-management-011",
+          "state": "requested",
+          "reference": "MARKETING--0011",
+          "subject": "Activate — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "priority": "High",
+          "dueDate": "2026-08-31",
+          "notes": "Demo evidence management record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+        },
+        {
+          "id": "evidence-management-012",
+          "state": "requested",
+          "reference": "MARKETING--0012",
+          "subject": "Activate — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "priority": "Critical",
+          "dueDate": "2026-09-03",
+          "notes": "Demo evidence management record for evidence package; verify evidence and next action before completion. — Evidence Package"
+        },
+        {
+          "id": "evidence-management-013",
+          "state": "requested",
+          "reference": "MARKETING--0013",
+          "subject": "Activate — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "priority": "Low",
+          "dueDate": "2026-09-06",
+          "notes": "Demo evidence management record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+        },
+        {
+          "id": "evidence-management-014",
+          "state": "requested",
+          "reference": "MARKETING--0014",
+          "subject": "Activate — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "priority": "Medium",
+          "dueDate": "2026-09-09",
+          "notes": "Demo evidence management record for performance review; verify evidence and next action before completion. — Performance Review"
+        },
+        {
+          "id": "evidence-management-015",
+          "state": "requested",
+          "reference": "MARKETING--0015",
+          "subject": "Activate — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "priority": "High",
+          "dueDate": "2026-09-12",
+          "notes": "Demo evidence management record for final verification; verify evidence and next action before completion. — Final Verification"
+        }
+      ]
+    },
+    {
+      "id": "exception-resolution",
+      "title": "Ad Compliance Exception Resolution",
+      "description": "Manage exception resolution for Ad Compliance within Marketing Copy Generator, with explicit ownership, due dates, state transitions, and audit history.",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "subject",
+          "label": "Ad Compliance Subject",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Operational Notes",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "open",
+        "investigating",
+        "remediating",
+        "resolved",
+        "waived"
+      ],
+      "transitions": [
+        {
+          "id": "investigate",
+          "label": "Investigate Exception",
+          "from": [
+            "open"
+          ],
+          "to": "investigating"
+        },
+        {
+          "id": "remediate",
+          "label": "Start Remediation",
+          "from": [
+            "investigating"
+          ],
+          "to": "remediating"
+        },
+        {
+          "id": "resolve",
+          "label": "Resolve Exception",
+          "from": [
+            "investigating",
+            "remediating"
+          ],
+          "to": "resolved"
+        },
+        {
+          "id": "waive",
+          "label": "Approve Waiver",
+          "from": [
+            "investigating"
+          ],
+          "to": "waived"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "exception-resolution-001",
+          "state": "open",
+          "reference": "MARKETING--0001",
+          "subject": "Ad Compliance — North Region — North Region",
+          "owner": "Avery Morgan",
+          "priority": "Low",
+          "dueDate": "2026-08-01",
+          "notes": "Demo exception resolution record for north region; verify evidence and next action before completion. — North Region"
+        },
+        {
+          "id": "exception-resolution-002",
+          "state": "open",
+          "reference": "MARKETING--0002",
+          "subject": "Ad Compliance — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "priority": "Medium",
+          "dueDate": "2026-08-04",
+          "notes": "Demo exception resolution record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+        },
+        {
+          "id": "exception-resolution-003",
+          "state": "open",
+          "reference": "MARKETING--0003",
+          "subject": "Ad Compliance — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "priority": "High",
+          "dueDate": "2026-08-07",
+          "notes": "Demo exception resolution record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+        },
+        {
+          "id": "exception-resolution-004",
+          "state": "open",
+          "reference": "MARKETING--0004",
+          "subject": "Ad Compliance — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "priority": "Critical",
+          "dueDate": "2026-08-10",
+          "notes": "Demo exception resolution record for priority queue; verify evidence and next action before completion. — Priority Queue"
+        },
+        {
+          "id": "exception-resolution-005",
+          "state": "open",
+          "reference": "MARKETING--0005",
+          "subject": "Ad Compliance — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "priority": "Low",
+          "dueDate": "2026-08-13",
+          "notes": "Demo exception resolution record for operations review; verify evidence and next action before completion. — Operations Review"
+        },
+        {
+          "id": "exception-resolution-006",
+          "state": "open",
+          "reference": "MARKETING--0006",
+          "subject": "Ad Compliance — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "priority": "Medium",
+          "dueDate": "2026-08-16",
+          "notes": "Demo exception resolution record for customer request; verify evidence and next action before completion. — Customer Request"
+        },
+        {
+          "id": "exception-resolution-007",
+          "state": "open",
+          "reference": "MARKETING--0007",
+          "subject": "Ad Compliance — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "priority": "High",
+          "dueDate": "2026-08-19",
+          "notes": "Demo exception resolution record for compliance check; verify evidence and next action before completion. — Compliance Check"
+        },
+        {
+          "id": "exception-resolution-008",
+          "state": "open",
+          "reference": "MARKETING--0008",
+          "subject": "Ad Compliance — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "priority": "Critical",
+          "dueDate": "2026-08-22",
+          "notes": "Demo exception resolution record for service window; verify evidence and next action before completion. — Service Window"
+        },
+        {
+          "id": "exception-resolution-009",
+          "state": "open",
+          "reference": "MARKETING--0009",
+          "subject": "Ad Compliance — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "priority": "Low",
+          "dueDate": "2026-08-25",
+          "notes": "Demo exception resolution record for quality sample; verify evidence and next action before completion. — Quality Sample"
+        },
+        {
+          "id": "exception-resolution-010",
+          "state": "open",
+          "reference": "MARKETING--0010",
+          "subject": "Ad Compliance — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "priority": "Medium",
+          "dueDate": "2026-08-28",
+          "notes": "Demo exception resolution record for management review; verify evidence and next action before completion. — Management Review"
+        },
+        {
+          "id": "exception-resolution-011",
+          "state": "open",
+          "reference": "MARKETING--0011",
+          "subject": "Ad Compliance — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "priority": "High",
+          "dueDate": "2026-08-31",
+          "notes": "Demo exception resolution record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+        },
+        {
+          "id": "exception-resolution-012",
+          "state": "open",
+          "reference": "MARKETING--0012",
+          "subject": "Ad Compliance — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "priority": "Critical",
+          "dueDate": "2026-09-03",
+          "notes": "Demo exception resolution record for evidence package; verify evidence and next action before completion. — Evidence Package"
+        },
+        {
+          "id": "exception-resolution-013",
+          "state": "open",
+          "reference": "MARKETING--0013",
+          "subject": "Ad Compliance — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "priority": "Low",
+          "dueDate": "2026-09-06",
+          "notes": "Demo exception resolution record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+        },
+        {
+          "id": "exception-resolution-014",
+          "state": "open",
+          "reference": "MARKETING--0014",
+          "subject": "Ad Compliance — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "priority": "Medium",
+          "dueDate": "2026-09-09",
+          "notes": "Demo exception resolution record for performance review; verify evidence and next action before completion. — Performance Review"
+        },
+        {
+          "id": "exception-resolution-015",
+          "state": "open",
+          "reference": "MARKETING--0015",
+          "subject": "Ad Compliance — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "priority": "High",
+          "dueDate": "2026-09-12",
+          "notes": "Demo exception resolution record for final verification; verify evidence and next action before completion. — Final Verification"
+        }
+      ]
+    },
+    {
+      "id": "approval-control",
+      "title": "Ad Compliance Matrix Page Approval Control",
+      "description": "Manage approval control for Ad Compliance Matrix Page within Marketing Copy Generator, with explicit ownership, due dates, state transitions, and audit history.",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "subject",
+          "label": "Ad Compliance Matrix Page Subject",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Operational Notes",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "prepared",
+        "submitted",
+        "reviewing",
+        "approved",
+        "declined"
+      ],
+      "transitions": [
+        {
+          "id": "submit",
+          "label": "Submit for Approval",
+          "from": [
+            "prepared"
+          ],
+          "to": "submitted"
+        },
+        {
+          "id": "review",
+          "label": "Begin Approval Review",
+          "from": [
+            "submitted"
+          ],
+          "to": "reviewing"
+        },
+        {
+          "id": "approve",
+          "label": "Approve",
+          "from": [
+            "reviewing"
+          ],
+          "to": "approved"
+        },
+        {
+          "id": "decline",
+          "label": "Decline",
+          "from": [
+            "submitted",
+            "reviewing"
+          ],
+          "to": "declined"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "approval-control-001",
+          "state": "prepared",
+          "reference": "MARKETING--0001",
+          "subject": "Ad Compliance Matrix Page — North Region — North Region",
+          "owner": "Avery Morgan",
+          "priority": "Low",
+          "dueDate": "2026-08-01",
+          "notes": "Demo approval control record for north region; verify evidence and next action before completion. — North Region"
+        },
+        {
+          "id": "approval-control-002",
+          "state": "prepared",
+          "reference": "MARKETING--0002",
+          "subject": "Ad Compliance Matrix Page — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "priority": "Medium",
+          "dueDate": "2026-08-04",
+          "notes": "Demo approval control record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+        },
+        {
+          "id": "approval-control-003",
+          "state": "prepared",
+          "reference": "MARKETING--0003",
+          "subject": "Ad Compliance Matrix Page — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "priority": "High",
+          "dueDate": "2026-08-07",
+          "notes": "Demo approval control record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+        },
+        {
+          "id": "approval-control-004",
+          "state": "prepared",
+          "reference": "MARKETING--0004",
+          "subject": "Ad Compliance Matrix Page — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "priority": "Critical",
+          "dueDate": "2026-08-10",
+          "notes": "Demo approval control record for priority queue; verify evidence and next action before completion. — Priority Queue"
+        },
+        {
+          "id": "approval-control-005",
+          "state": "prepared",
+          "reference": "MARKETING--0005",
+          "subject": "Ad Compliance Matrix Page — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "priority": "Low",
+          "dueDate": "2026-08-13",
+          "notes": "Demo approval control record for operations review; verify evidence and next action before completion. — Operations Review"
+        },
+        {
+          "id": "approval-control-006",
+          "state": "prepared",
+          "reference": "MARKETING--0006",
+          "subject": "Ad Compliance Matrix Page — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "priority": "Medium",
+          "dueDate": "2026-08-16",
+          "notes": "Demo approval control record for customer request; verify evidence and next action before completion. — Customer Request"
+        },
+        {
+          "id": "approval-control-007",
+          "state": "prepared",
+          "reference": "MARKETING--0007",
+          "subject": "Ad Compliance Matrix Page — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "priority": "High",
+          "dueDate": "2026-08-19",
+          "notes": "Demo approval control record for compliance check; verify evidence and next action before completion. — Compliance Check"
+        },
+        {
+          "id": "approval-control-008",
+          "state": "prepared",
+          "reference": "MARKETING--0008",
+          "subject": "Ad Compliance Matrix Page — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "priority": "Critical",
+          "dueDate": "2026-08-22",
+          "notes": "Demo approval control record for service window; verify evidence and next action before completion. — Service Window"
+        },
+        {
+          "id": "approval-control-009",
+          "state": "prepared",
+          "reference": "MARKETING--0009",
+          "subject": "Ad Compliance Matrix Page — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "priority": "Low",
+          "dueDate": "2026-08-25",
+          "notes": "Demo approval control record for quality sample; verify evidence and next action before completion. — Quality Sample"
+        },
+        {
+          "id": "approval-control-010",
+          "state": "prepared",
+          "reference": "MARKETING--0010",
+          "subject": "Ad Compliance Matrix Page — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "priority": "Medium",
+          "dueDate": "2026-08-28",
+          "notes": "Demo approval control record for management review; verify evidence and next action before completion. — Management Review"
+        },
+        {
+          "id": "approval-control-011",
+          "state": "prepared",
+          "reference": "MARKETING--0011",
+          "subject": "Ad Compliance Matrix Page — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "priority": "High",
+          "dueDate": "2026-08-31",
+          "notes": "Demo approval control record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+        },
+        {
+          "id": "approval-control-012",
+          "state": "prepared",
+          "reference": "MARKETING--0012",
+          "subject": "Ad Compliance Matrix Page — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "priority": "Critical",
+          "dueDate": "2026-09-03",
+          "notes": "Demo approval control record for evidence package; verify evidence and next action before completion. — Evidence Package"
+        },
+        {
+          "id": "approval-control-013",
+          "state": "prepared",
+          "reference": "MARKETING--0013",
+          "subject": "Ad Compliance Matrix Page — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "priority": "Low",
+          "dueDate": "2026-09-06",
+          "notes": "Demo approval control record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+        },
+        {
+          "id": "approval-control-014",
+          "state": "prepared",
+          "reference": "MARKETING--0014",
+          "subject": "Ad Compliance Matrix Page — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "priority": "Medium",
+          "dueDate": "2026-09-09",
+          "notes": "Demo approval control record for performance review; verify evidence and next action before completion. — Performance Review"
+        },
+        {
+          "id": "approval-control-015",
+          "state": "prepared",
+          "reference": "MARKETING--0015",
+          "subject": "Ad Compliance Matrix Page — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "priority": "High",
+          "dueDate": "2026-09-12",
+          "notes": "Demo approval control record for final verification; verify evidence and next action before completion. — Final Verification"
+        }
+      ]
+    },
+    {
+      "id": "performance-reporting",
+      "title": "Ad Copy Performance Reporting",
+      "description": "Manage performance reporting for Ad Copy within Marketing Copy Generator, with explicit ownership, due dates, state transitions, and audit history.",
+      "fields": [
+        {
+          "key": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "subject",
+          "label": "Ad Copy Subject",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Operational Notes",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "states": [
+        "requested",
+        "preparing",
+        "ready",
+        "delivered",
+        "failed"
+      ],
+      "transitions": [
+        {
+          "id": "prepare",
+          "label": "Prepare Report",
+          "from": [
+            "requested",
+            "failed"
+          ],
+          "to": "preparing"
+        },
+        {
+          "id": "ready",
+          "label": "Mark Ready",
+          "from": [
+            "preparing"
+          ],
+          "to": "ready"
+        },
+        {
+          "id": "deliver",
+          "label": "Record Delivery",
+          "from": [
+            "ready"
+          ],
+          "to": "delivered"
+        },
+        {
+          "id": "fail",
+          "label": "Record Failure",
+          "from": [
+            "preparing"
+          ],
+          "to": "failed"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "performance-reporting-001",
+          "state": "requested",
+          "reference": "MARKETING--0001",
+          "subject": "Ad Copy — North Region — North Region",
+          "owner": "Avery Morgan",
+          "priority": "Low",
+          "dueDate": "2026-08-01",
+          "notes": "Demo performance reporting record for north region; verify evidence and next action before completion. — North Region"
+        },
+        {
+          "id": "performance-reporting-002",
+          "state": "requested",
+          "reference": "MARKETING--0002",
+          "subject": "Ad Copy — Enterprise Account — Enterprise Account",
+          "owner": "Jordan Lee",
+          "priority": "Medium",
+          "dueDate": "2026-08-04",
+          "notes": "Demo performance reporting record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+        },
+        {
+          "id": "performance-reporting-003",
+          "state": "requested",
+          "reference": "MARKETING--0003",
+          "subject": "Ad Copy — Quarterly Cycle — Quarterly Cycle",
+          "owner": "Taylor Brooks",
+          "priority": "High",
+          "dueDate": "2026-08-07",
+          "notes": "Demo performance reporting record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+        },
+        {
+          "id": "performance-reporting-004",
+          "state": "requested",
+          "reference": "MARKETING--0004",
+          "subject": "Ad Copy — Priority Queue — Priority Queue",
+          "owner": "Morgan Chen",
+          "priority": "Critical",
+          "dueDate": "2026-08-10",
+          "notes": "Demo performance reporting record for priority queue; verify evidence and next action before completion. — Priority Queue"
+        },
+        {
+          "id": "performance-reporting-005",
+          "state": "requested",
+          "reference": "MARKETING--0005",
+          "subject": "Ad Copy — Operations Review — Operations Review",
+          "owner": "Riley Patel",
+          "priority": "Low",
+          "dueDate": "2026-08-13",
+          "notes": "Demo performance reporting record for operations review; verify evidence and next action before completion. — Operations Review"
+        },
+        {
+          "id": "performance-reporting-006",
+          "state": "requested",
+          "reference": "MARKETING--0006",
+          "subject": "Ad Copy — Customer Request — Customer Request",
+          "owner": "Casey Nguyen",
+          "priority": "Medium",
+          "dueDate": "2026-08-16",
+          "notes": "Demo performance reporting record for customer request; verify evidence and next action before completion. — Customer Request"
+        },
+        {
+          "id": "performance-reporting-007",
+          "state": "requested",
+          "reference": "MARKETING--0007",
+          "subject": "Ad Copy — Compliance Check — Compliance Check",
+          "owner": "Cameron Diaz",
+          "priority": "High",
+          "dueDate": "2026-08-19",
+          "notes": "Demo performance reporting record for compliance check; verify evidence and next action before completion. — Compliance Check"
+        },
+        {
+          "id": "performance-reporting-008",
+          "state": "requested",
+          "reference": "MARKETING--0008",
+          "subject": "Ad Copy — Service Window — Service Window",
+          "owner": "Drew Wilson",
+          "priority": "Critical",
+          "dueDate": "2026-08-22",
+          "notes": "Demo performance reporting record for service window; verify evidence and next action before completion. — Service Window"
+        },
+        {
+          "id": "performance-reporting-009",
+          "state": "requested",
+          "reference": "MARKETING--0009",
+          "subject": "Ad Copy — Quality Sample — Quality Sample",
+          "owner": "Emerson Clark",
+          "priority": "Low",
+          "dueDate": "2026-08-25",
+          "notes": "Demo performance reporting record for quality sample; verify evidence and next action before completion. — Quality Sample"
+        },
+        {
+          "id": "performance-reporting-010",
+          "state": "requested",
+          "reference": "MARKETING--0010",
+          "subject": "Ad Copy — Management Review — Management Review",
+          "owner": "Hayden Kim",
+          "priority": "Medium",
+          "dueDate": "2026-08-28",
+          "notes": "Demo performance reporting record for management review; verify evidence and next action before completion. — Management Review"
+        },
+        {
+          "id": "performance-reporting-011",
+          "state": "requested",
+          "reference": "MARKETING--0011",
+          "subject": "Ad Copy — Exception Follow-up — Exception Follow-up",
+          "owner": "Jamie Rivera",
+          "priority": "High",
+          "dueDate": "2026-08-31",
+          "notes": "Demo performance reporting record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+        },
+        {
+          "id": "performance-reporting-012",
+          "state": "requested",
+          "reference": "MARKETING--0012",
+          "subject": "Ad Copy — Evidence Package — Evidence Package",
+          "owner": "Kai Thompson",
+          "priority": "Critical",
+          "dueDate": "2026-09-03",
+          "notes": "Demo performance reporting record for evidence package; verify evidence and next action before completion. — Evidence Package"
+        },
+        {
+          "id": "performance-reporting-013",
+          "state": "requested",
+          "reference": "MARKETING--0013",
+          "subject": "Ad Copy — Planning Cycle — Planning Cycle",
+          "owner": "Logan Shah",
+          "priority": "Low",
+          "dueDate": "2026-09-06",
+          "notes": "Demo performance reporting record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+        },
+        {
+          "id": "performance-reporting-014",
+          "state": "requested",
+          "reference": "MARKETING--0014",
+          "subject": "Ad Copy — Performance Review — Performance Review",
+          "owner": "Parker Evans",
+          "priority": "Medium",
+          "dueDate": "2026-09-09",
+          "notes": "Demo performance reporting record for performance review; verify evidence and next action before completion. — Performance Review"
+        },
+        {
+          "id": "performance-reporting-015",
+          "state": "requested",
+          "reference": "MARKETING--0015",
+          "subject": "Ad Copy — Final Verification — Final Verification",
+          "owner": "Quinn Murphy",
+          "priority": "High",
+          "dueDate": "2026-09-12",
+          "notes": "Demo performance reporting record for final verification; verify evidence and next action before completion. — Final Verification"
+        }
+      ]
+    }
+  ],
+  "resources": []
+}

@@ -24,477 +24,6 @@
     ]
   },
   {
-    "name": "AI Optimization",
-    "canonicalKey": "ai optimization",
-    "aliases": [],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/AIOptimization",
-      "/ai-optimization"
-    ],
-    "sourceProjects": [
-      "AINewsletterGenerator"
-    ],
-    "consolidatedFromApps": [
-      "media-content-creative/marketing-copy-generator"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/components/Sidebar.js:22",
-        "route": "",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/App.js:69",
-        "route": "/ai-optimization",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/components/Sidebar.js:22",
-        "route": "/ai-optimization",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/pages/AIOptimization.js",
-        "route": "/AIOptimization",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      }
-    ]
-  },
-  {
-    "name": "AI Tools",
-    "canonicalKey": "ai",
-    "aliases": [
-      "AI",
-      "AI Feature Page",
-      "AI Features",
-      "AI History",
-      "AI Page",
-      "AI Tool Page",
-      "AI Tools Page",
-      "New AI Tools Page"
-    ],
-    "kinds": [
-      "api",
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/AIFeaturePage",
-      "/AIFeatures",
-      "/AIHistory",
-      "/AIPage",
-      "/AIToolPage",
-      "/AITools",
-      "/AIToolsPage",
-      "/NewAIToolsPage",
-      "/ai",
-      "/ai-history",
-      "/ai-tools",
-      "/api/ai-history"
-    ],
-    "sourceProjects": [
-      "AIBrandVoiceConsistencyChecker",
-      "AIComicBookGenerator",
-      "AIEventPlanner",
-      "AIGameAssetGenerator",
-      "AIInfluencerManagementPlatform",
-      "AILocalizationTranslationAgency",
-      "AIMuseumCulturalInstitutionManager",
-      "AIMusicRightsRoyaltyTracker",
-      "AIMusicSchoolAcademyManager",
-      "AINewsletterGenerator",
-      "AINewsroomAssistant",
-      "AIPodcastProducer",
-      "AISlideDeckGenerator",
-      "AITheaterPerformingArtsManager",
-      "AIVideoIntelligence",
-      "AIVideoTestimonialCreator",
-      "AiImageGeneration",
-      "AiInteriorDesign",
-      "AiMarketingCopyGenerator"
-    ],
-    "consolidatedFromApps": [
-      "media-content-creative/comic-book-generator",
-      "media-content-creative/esports-performance-analyzer",
-      "media-content-creative/event-planner",
-      "media-content-creative/game-balancing-playtesting-agent",
-      "media-content-creative/logo-brand-kit-generator",
-      "media-content-creative/marketing-copy-generator",
-      "media-content-creative/music-generation",
-      "media-content-creative/social-media-manager",
-      "media-content-creative/video-generation"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AiImageGeneration",
-        "path": "backend/routes/exportData.js:44",
-        "route": "/ai-history",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVideoTestimonialCreator",
-        "path": "backend/server.js:1013",
-        "route": "/api/ai-history",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/App.js:94",
-        "route": "/ai-history",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/components/Layout.js:61",
-        "route": "/ai-history",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/pages/AIHistory.js",
-        "route": "/AIHistory",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/components/Sidebar.js:23",
-        "route": "",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/App.js:68",
-        "route": "/ai-history",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/components/Sidebar.js:23",
-        "route": "/ai-history",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/pages/AIHistory.js",
-        "route": "/AIHistory",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsroomAssistant",
-        "path": "frontend/src/App.jsx:83",
-        "route": "/ai-history",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsroomAssistant",
-        "path": "frontend/src/components/Layout.jsx:22",
-        "route": "/ai-history",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsroomAssistant",
-        "path": "frontend/src/pages/AIHistory.jsx",
-        "route": "/AIHistory",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMusicRightsRoyaltyTracker",
-        "path": "client/src/pages/AIPage.js",
-        "route": "/AIPage",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMusicRightsRoyaltyTracker",
-        "path": "client/src/App.js:65",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMusicRightsRoyaltyTracker",
-        "path": "client/src/components/Layout.js:22",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIMusicSchoolAcademyManager",
-        "path": "frontend/src/components/Sidebar.jsx:81",
-        "route": "",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AiImageGeneration",
-        "path": "frontend/src/components/Sidebar.jsx:22",
-        "route": "",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMusicRightsRoyaltyTracker",
-        "path": "client/src/pages/AIToolsPage.js",
-        "route": "/AIToolsPage",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVideoIntelligence",
-        "path": "frontend/src/App.jsx:164",
-        "route": "/ai",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/pages/AIPage.js",
-        "route": "/AIPage",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBrandVoiceConsistencyChecker",
-        "path": "client/src/pages/AIToolPage.jsx",
-        "route": "/AIToolPage",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiInteriorDesign",
-        "path": "frontend/src/App.jsx:4081",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiInteriorDesign",
-        "path": "frontend/src/App.jsx:412",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/components/Sidebar.js:21",
-        "route": "",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/App.js:67",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/components/Sidebar.js:21",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/pages/AITools.js",
-        "route": "/AITools",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/pages/Dashboard.js:20",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISlideDeckGenerator",
-        "path": "frontend/src/App.js:284",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiMarketingCopyGenerator",
-        "path": "frontend/src/App.js:1857",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISlideDeckGenerator",
-        "path": "frontend/src/pages/NewAIToolsPage.js",
-        "route": "/NewAIToolsPage",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGameAssetGenerator",
-        "path": "frontend/src/App.jsx:148",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGameAssetGenerator",
-        "path": "frontend/src/pages/AIToolsPage.jsx",
-        "route": "/AIToolsPage",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/App.jsx:203",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/App.jsx:94",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/pages/AITools.jsx",
-        "route": "/AITools",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/pages/Dashboard.jsx:37",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/pages/AIFeaturePage.jsx",
-        "route": "/AIFeaturePage",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIComicBookGenerator",
-        "path": "client/src/App.jsx:157",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIComicBookGenerator",
-        "path": "client/src/pages/AITools.jsx",
-        "route": "/AITools",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITheaterPerformingArtsManager",
-        "path": "frontend/src/pages/AIFeaturePage.js",
-        "route": "/AIFeaturePage",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMuseumCulturalInstitutionManager",
-        "path": "frontend/src/pages/AIFeatures.jsx",
-        "route": "/AIFeatures",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMuseumCulturalInstitutionManager",
-        "path": "frontend/src/App.jsx:32",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsroomAssistant",
-        "path": "frontend/src/App.jsx:81",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsroomAssistant",
-        "path": "frontend/src/components/Layout.jsx:20",
-        "route": "/ai-tools",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsroomAssistant",
-        "path": "frontend/src/pages/AITools.jsx",
-        "route": "/AITools",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIEventPlanner",
-        "path": "frontend/src/pages/AIPage.js",
-        "route": "/AIPage",
-        "originApp": "media-content-creative/event-planner"
-      }
-    ]
-  },
-  {
-    "name": "Ab Tests Page",
-    "canonicalKey": "ab tests",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/ABTestsPage"
-    ],
-    "sourceProjects": [
-      "AIAdCopyCreativeGenerator"
-    ],
-    "consolidatedFromApps": [
-      "media-content-creative/marketing-copy-generator"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "frontend/src/pages/ABTestsPage.jsx",
-        "route": "/ABTestsPage",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      }
-    ]
-  },
-  {
     "name": "Ab Variation",
     "canonicalKey": "ab variation",
     "aliases": [],
@@ -728,7 +257,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:144",
+        "path": "server/routes/ai.js:149",
         "route": "/adjust-tone",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -754,16 +283,478 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:362",
+        "path": "server/routes/ai.js:367",
         "route": "/agentic-campaign-orchestrate",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
   },
   {
+    "name": "AI History",
+    "canonicalKey": "ai history",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/AIHistory",
+      "/ai-history"
+    ],
+    "sourceProjects": [
+      "AILocalizationTranslationAgency",
+      "AINewsletterGenerator",
+      "AINewsroomAssistant",
+      "AiImageGeneration"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/logo-brand-kit-generator",
+      "media-content-creative/marketing-copy-generator",
+      "media-content-creative/music-generation",
+      "media-content-creative/social-media-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/App.js:94",
+        "route": "/ai-history",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/components/Layout.js:61",
+        "route": "/ai-history",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIHistory.js",
+        "route": "/AIHistory",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/components/Sidebar.js:23",
+        "route": "",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/App.js:68",
+        "route": "/ai-history",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/components/Sidebar.js:23",
+        "route": "/ai-history",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIHistory.js",
+        "route": "/AIHistory",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiImageGeneration",
+        "path": "backend/routes/exportData.js:44",
+        "route": "/ai-history",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsroomAssistant",
+        "path": "frontend/src/App.jsx:83",
+        "route": "/ai-history",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsroomAssistant",
+        "path": "frontend/src/components/Layout.jsx:22",
+        "route": "/ai-history",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsroomAssistant",
+        "path": "frontend/src/pages/AIHistory.jsx",
+        "route": "/AIHistory",
+        "originApp": "media-content-creative/social-media-manager"
+      }
+    ]
+  },
+  {
+    "name": "AI Optimization",
+    "canonicalKey": "ai optimization",
+    "aliases": [],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/AIOptimization",
+      "/ai-optimization"
+    ],
+    "sourceProjects": [
+      "AINewsletterGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/components/Sidebar.js:22",
+        "route": "",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/App.js:69",
+        "route": "/ai-optimization",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/components/Sidebar.js:22",
+        "route": "/ai-optimization",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js",
+        "route": "/AIOptimization",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "AI Tools",
+    "canonicalKey": "ai",
+    "aliases": [
+      "AI",
+      "AI Feature Page",
+      "AI Features",
+      "AI Page",
+      "AI Tool Page",
+      "AI Tools Page",
+      "New AI Tools Page"
+    ],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/AIFeaturePage",
+      "/AIFeatures",
+      "/AIPage",
+      "/AIToolPage",
+      "/AITools",
+      "/AIToolsPage",
+      "/NewAIToolsPage",
+      "/ai",
+      "/ai-tools"
+    ],
+    "sourceProjects": [
+      "AIBrandVoiceConsistencyChecker",
+      "AIComicBookGenerator",
+      "AIEventPlanner",
+      "AIGameAssetGenerator",
+      "AIInfluencerManagementPlatform",
+      "AILocalizationTranslationAgency",
+      "AIMuseumCulturalInstitutionManager",
+      "AIMusicRightsRoyaltyTracker",
+      "AIMusicSchoolAcademyManager",
+      "AINewsletterGenerator",
+      "AINewsroomAssistant",
+      "AIPodcastProducer",
+      "AISlideDeckGenerator",
+      "AITheaterPerformingArtsManager",
+      "AIVideoIntelligence",
+      "AiImageGeneration",
+      "AiInteriorDesign",
+      "AiMarketingCopyGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/comic-book-generator",
+      "media-content-creative/esports-performance-analyzer",
+      "media-content-creative/event-planner",
+      "media-content-creative/game-balancing-playtesting-agent",
+      "media-content-creative/logo-brand-kit-generator",
+      "media-content-creative/marketing-copy-generator",
+      "media-content-creative/music-generation",
+      "media-content-creative/social-media-manager",
+      "media-content-creative/video-generation"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/pages/AIFeaturePage.jsx",
+        "route": "/AIFeaturePage",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIComicBookGenerator",
+        "path": "client/src/App.jsx:157",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIComicBookGenerator",
+        "path": "client/src/pages/AITools.jsx",
+        "route": "/AITools",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/App.jsx:203",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/App.jsx:94",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/pages/AITools.jsx",
+        "route": "/AITools",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/pages/Dashboard.jsx:37",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGameAssetGenerator",
+        "path": "frontend/src/App.jsx:148",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGameAssetGenerator",
+        "path": "frontend/src/pages/AIToolsPage.jsx",
+        "route": "/AIToolsPage",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/AIPage.js",
+        "route": "/AIPage",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/pages/AIToolPage.jsx",
+        "route": "/AIToolPage",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/App.jsx:4081",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/App.jsx:412",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/components/Sidebar.js:21",
+        "route": "",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/App.js:67",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/components/Sidebar.js:21",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AITools.js",
+        "route": "/AITools",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/Dashboard.js:20",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/App.js:284",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "frontend/src/App.js:1857",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/NewAIToolsPage.js",
+        "route": "/NewAIToolsPage",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMusicRightsRoyaltyTracker",
+        "path": "client/src/pages/AIPage.js",
+        "route": "/AIPage",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMusicRightsRoyaltyTracker",
+        "path": "client/src/App.js:65",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMusicRightsRoyaltyTracker",
+        "path": "client/src/components/Layout.js:22",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMusicSchoolAcademyManager",
+        "path": "frontend/src/components/Sidebar.jsx:81",
+        "route": "",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AiImageGeneration",
+        "path": "frontend/src/components/Sidebar.jsx:22",
+        "route": "",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMusicRightsRoyaltyTracker",
+        "path": "client/src/pages/AIToolsPage.js",
+        "route": "/AIToolsPage",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITheaterPerformingArtsManager",
+        "path": "frontend/src/pages/AIFeaturePage.js",
+        "route": "/AIFeaturePage",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMuseumCulturalInstitutionManager",
+        "path": "frontend/src/pages/AIFeatures.jsx",
+        "route": "/AIFeatures",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMuseumCulturalInstitutionManager",
+        "path": "frontend/src/App.jsx:32",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsroomAssistant",
+        "path": "frontend/src/App.jsx:81",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsroomAssistant",
+        "path": "frontend/src/components/Layout.jsx:20",
+        "route": "/ai-tools",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsroomAssistant",
+        "path": "frontend/src/pages/AITools.jsx",
+        "route": "/AITools",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoIntelligence",
+        "path": "frontend/src/App.jsx:164",
+        "route": "/ai",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEventPlanner",
+        "path": "frontend/src/pages/AIPage.js",
+        "route": "/AIPage",
+        "originApp": "media-content-creative/event-planner"
+      }
+    ]
+  },
+  {
     "name": "Analytics",
     "canonicalKey": "analytic",
-    "aliases": [],
+    "aliases": [
+      "Analytics Page"
+    ],
     "kinds": [
       "model",
       "navigation",
@@ -771,6 +762,7 @@
     ],
     "routes": [
       "/Analytics",
+      "/AnalyticsPage",
       "/analytics",
       "analytics"
     ],
@@ -798,24 +790,66 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "AIVideoIntelligence",
-        "path": "frontend/src/App.jsx:169",
-        "route": "/analytics",
-        "originApp": "media-content-creative/video-generation"
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/App.jsx:93",
+        "route": "analytics",
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
-        "kind": "model",
-        "sourceProject": "AiVideoScriptContent",
-        "path": "backend/src/models/Analytics.ts",
-        "route": "",
-        "originApp": "media-content-creative/video-generation"
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/components/Layout.jsx:55",
+        "route": "/analytics",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/pages/Dashboard.jsx:14",
+        "route": "/analytics",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/App.jsx:199",
+        "route": "/analytics",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/App.jsx:82",
+        "route": "/analytics",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/pages/Analytics.jsx",
+        "route": "/Analytics",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGameBalancingPlaytestingAgent",
+        "path": "client/src/App.jsx:234",
+        "route": "/analytics",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
       },
       {
         "kind": "navigation",
-        "sourceProject": "AiVideoScriptContent",
-        "path": "frontend/src/components/Sidebar.tsx:138",
+        "sourceProject": "aIVoiceAgent",
+        "path": "src/components/layout/sidebar.tsx:33",
         "route": "",
-        "originApp": "media-content-creative/video-generation"
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIVoiceAgent",
+        "path": "src/app/(dashboard)/analytics/page.tsx",
+        "route": "/analytics",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
       },
       {
         "kind": "navigation",
@@ -868,6 +902,41 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AISocialMediaManager",
+        "path": "frontend/src/App.jsx:68",
+        "route": "analytics",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISocialMediaManager",
+        "path": "frontend/src/pages/AnalyticsPage.jsx",
+        "route": "/AnalyticsPage",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoIntelligence",
+        "path": "frontend/src/App.jsx:169",
+        "route": "/analytics",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "model",
+        "sourceProject": "AiVideoScriptContent",
+        "path": "backend/src/models/Analytics.ts",
+        "route": "",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AiVideoScriptContent",
+        "path": "frontend/src/components/Sidebar.tsx:138",
+        "route": "",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AIPromptEngineeringStudio",
         "path": "frontend/src/App.js:129",
         "route": "/analytics",
@@ -893,76 +962,6 @@
         "path": "frontend/src/pages/Dashboard.jsx:110",
         "route": "/analytics",
         "originApp": "media-content-creative/voice-forge"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGameBalancingPlaytestingAgent",
-        "path": "client/src/App.jsx:234",
-        "route": "/analytics",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "aIVoiceAgent",
-        "path": "src/components/layout/sidebar.tsx:44",
-        "route": "",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "aIVoiceAgent",
-        "path": "src/app/(dashboard)/analytics/page.tsx",
-        "route": "/analytics",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/App.jsx:199",
-        "route": "/analytics",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/App.jsx:82",
-        "route": "/analytics",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/pages/Analytics.jsx",
-        "route": "/Analytics",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/App.jsx:93",
-        "route": "analytics",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/components/Layout.jsx:55",
-        "route": "/analytics",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/pages/Dashboard.jsx:14",
-        "route": "/analytics",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/App.jsx:68",
-        "route": "analytics",
-        "originApp": "media-content-creative/social-media-manager"
       }
     ]
   },
@@ -1026,11 +1025,11 @@
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AiVideoScriptContent",
-        "path": "backend/src/routes/extras.routes.ts:91",
-        "route": "/audience-sentiment",
-        "originApp": "media-content-creative/video-generation"
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/pages/AudienceSentimentPage.jsx",
+        "route": "/AudienceSentimentPage",
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "api",
@@ -1068,11 +1067,11 @@
         "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/pages/AudienceSentimentPage.jsx",
-        "route": "/AudienceSentimentPage",
-        "originApp": "media-content-creative/comic-book-generator"
+        "kind": "api",
+        "sourceProject": "AiVideoScriptContent",
+        "path": "backend/src/routes/extras.routes.ts:93",
+        "route": "/audience-sentiment",
+        "originApp": "media-content-creative/video-generation"
       }
     ]
   },
@@ -1096,7 +1095,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:384",
+        "path": "server/routes/ai.js:389",
         "route": "/batch-content-variants",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -1128,6 +1127,13 @@
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "AISEOContentWriter",
+        "path": "server/routes/api.js:514",
+        "route": "/ai/blog-posts",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AiMarketingCopyGenerator",
         "path": "backend/src/routes/ai.js:204",
         "route": "/blog-post",
@@ -1139,13 +1145,6 @@
         "path": "frontend/src/App.js:350",
         "route": "/blog-posts",
         "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISEOContentWriter",
-        "path": "server/routes/api.js:514",
-        "route": "/ai/blog-posts",
-        "originApp": "media-content-creative/content-studio"
       }
     ]
   },
@@ -1359,6 +1358,34 @@
     "evidence": [
       {
         "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/App.jsx:197",
+        "route": "/campaigns",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/App.jsx:61",
+        "route": "/campaigns",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/pages/Campaigns.jsx",
+        "route": "/Campaigns",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "frontend/src/pages/Dashboard.jsx:29",
+        "route": "/campaigns",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AIAdCopyCreativeGenerator",
         "path": "frontend/src/pages/CampaignDetailPage.jsx",
         "route": "/CampaignDetailPage",
@@ -1415,31 +1442,10 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/App.jsx:197",
-        "route": "/campaigns",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/App.jsx:61",
-        "route": "/campaigns",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/pages/Campaigns.jsx",
-        "route": "/Campaigns",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "frontend/src/pages/Dashboard.jsx:29",
-        "route": "/campaigns",
-        "originApp": "media-content-creative/esports-performance-analyzer"
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "frontend/src/pages/CampaignsPage.jsx",
+        "route": "/CampaignsPage",
+        "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
         "kind": "page",
@@ -1454,13 +1460,6 @@
         "path": "frontend/src/pages/Campaigns.jsx",
         "route": "/Campaigns",
         "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "frontend/src/pages/CampaignsPage.jsx",
-        "route": "/CampaignsPage",
-        "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
   },
@@ -1688,7 +1687,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:270",
+        "path": "server/routes/ai.js:275",
         "route": "/churn-detection",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -1813,7 +1812,7 @@
       {
         "kind": "api",
         "sourceProject": "AIBrandVoiceConsistencyChecker",
-        "path": "server/routes/ai.js:91",
+        "path": "server/routes/ai.js:92",
         "route": "/monitor-competitor",
         "originApp": "media-content-creative/logo-brand-kit-generator"
       },
@@ -1917,6 +1916,32 @@
         "sourceProject": "AISlideDeckGenerator",
         "path": "backend/routes/ai.js:451",
         "route": "/content-quality-feedback",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Copy Advice",
+    "canonicalKey": "advice copy",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/copy-advice"
+    ],
+    "sourceProjects": [
+      "AiMarketingCopyGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "backend/src/routes/runtimeAi.js:7",
+        "route": "/copy-advice",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -2196,7 +2221,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:431",
+        "path": "server/routes/ai.js:436",
         "route": "/dynamic-content-blocks",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -2317,6 +2342,126 @@
     ]
   },
   {
+    "name": "Evidence",
+    "canonicalKey": "evidence",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/evidence",
+      "/cases/:id/evidence"
+    ],
+    "sourceProjects": [
+      "AIAdCopyCreativeGenerator",
+      "AILocalizationTranslationAgency",
+      "AIMemoryBookCreator",
+      "AIMusicSchoolAcademyManager",
+      "AINewsletterGenerator",
+      "AINewsroomAssistant",
+      "AIPodcastProducer",
+      "AIPromptEngineeringStudio",
+      "AITheaterPerformingArtsManager",
+      "AiImageGeneration",
+      "AiInteriorDesign",
+      "AiMarketingCopyGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/comic-book-generator",
+      "media-content-creative/logo-brand-kit-generator",
+      "media-content-creative/marketing-copy-generator",
+      "media-content-creative/music-generation",
+      "media-content-creative/social-media-manager",
+      "media-content-creative/voice-forge"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "backend/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPodcastProducer",
+        "path": "backend/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiInteriorDesign",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/src/routes/governedWorkflow.js:132",
+        "route": "/:id/evidence",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMusicSchoolAcademyManager",
+        "path": "backend/src/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiImageGeneration",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AINewsroomAssistant",
+        "path": "backend/src/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITheaterPerformingArtsManager",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPromptEngineeringStudio",
+        "path": "backend/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "media-content-creative/voice-forge"
+      }
+    ]
+  },
+  {
     "name": "Export Pptx",
     "canonicalKey": "export pptx",
     "aliases": [],
@@ -2370,6 +2515,13 @@
     ],
     "evidence": [
       {
+        "kind": "api",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "backend/routes/contractTemplates.js:132",
+        "route": "/:key",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
         "kind": "page",
         "sourceProject": "AIBrandVoiceConsistencyChecker",
         "path": "client/src/App.jsx:31",
@@ -2389,13 +2541,6 @@
         "path": "frontend/src/App.jsx:45",
         "route": "/feature/:featureKey",
         "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "backend/routes/contractTemplates.js:132",
-        "route": "/:key",
-        "originApp": "media-content-creative/esports-performance-analyzer"
       }
     ]
   },
@@ -2732,17 +2877,17 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "AiMarketingCopyGenerator",
-        "path": "frontend/src/pages/GapCollaborative.jsx",
-        "route": "/GapCollaborative",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIMemoryBookCreator",
         "path": "frontend/src/pages/GapCollaborative.jsx",
         "route": "/GapCollaborative",
         "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "frontend/src/pages/GapCollaborative.jsx",
+        "route": "/GapCollaborative",
+        "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
   },
@@ -3094,7 +3239,7 @@
   },
   {
     "name": "Gap Multi Platform Templates Meta Google",
-    "canonicalKey": "gap google meta multi templates",
+    "canonicalKey": "gap google meta multi template",
     "aliases": [],
     "kinds": [
       "page"
@@ -3188,7 +3333,7 @@
   },
   {
     "name": "Gap No Designconsistencycheck Fonts Colors",
-    "canonicalKey": "color designconsistencycheck fonts gap no",
+    "canonicalKey": "color designconsistencycheck font gap no",
     "aliases": [],
     "kinds": [
       "page"
@@ -3256,7 +3401,7 @@
   },
   {
     "name": "Gap No Presentation Analytics Viewer Engagement",
-    "canonicalKey": "analytics engagement gap no presentation viewer",
+    "canonicalKey": "analytic engagement gap no presentation viewer",
     "aliases": [],
     "kinds": [
       "page"
@@ -3290,7 +3435,7 @@
   },
   {
     "name": "Gap No Presenter Mode Timer Notes View",
-    "canonicalKey": "gap mode no notes presenter timer",
+    "canonicalKey": "gap mode no note presenter timer",
     "aliases": [],
     "kinds": [
       "page"
@@ -3494,7 +3639,7 @@
   },
   {
     "name": "Gap Notifications Webhooks Subsystem",
-    "canonicalKey": "gap notifications subsystem webhooks",
+    "canonicalKey": "gap notification subsystem webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -3624,7 +3769,7 @@
   },
   {
     "name": "Gap Reporting Analytics Dashboard",
-    "canonicalKey": "analytics dashboard gap reporting",
+    "canonicalKey": "analytic dashboard gap reporting",
     "aliases": [],
     "kinds": [
       "page"
@@ -3929,17 +4074,17 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:96",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "backend/routes/ai.js:71",
         "route": "/generate-content",
-        "originApp": "media-content-creative/marketing-copy-generator"
+        "originApp": "media-content-creative/esports-performance-analyzer"
       },
       {
         "kind": "api",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "backend/routes/ai.js:70",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "server/routes/ai.js:101",
         "route": "/generate-content",
-        "originApp": "media-content-creative/esports-performance-analyzer"
+        "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
   },
@@ -4067,7 +4212,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:118",
+        "path": "server/routes/ai.js:123",
         "route": "/generate-subject",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -4193,11 +4338,18 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AiImageGeneration",
-        "path": "frontend/src/components/Sidebar.jsx:30",
-        "route": "",
-        "originApp": "media-content-creative/music-generation"
+        "kind": "page",
+        "sourceProject": "AiContentStudio",
+        "path": "frontend/src/App.jsx:66",
+        "route": "images",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiContentStudio",
+        "path": "frontend/src/components/Layout.jsx:29",
+        "route": "/images",
+        "originApp": "media-content-creative/content-studio"
       },
       {
         "kind": "page",
@@ -4214,18 +4366,11 @@
         "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
-        "kind": "page",
-        "sourceProject": "AiContentStudio",
-        "path": "frontend/src/App.jsx:66",
-        "route": "images",
-        "originApp": "media-content-creative/content-studio"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiContentStudio",
-        "path": "frontend/src/components/Layout.jsx:29",
-        "route": "/images",
-        "originApp": "media-content-creative/content-studio"
+        "kind": "navigation",
+        "sourceProject": "AiImageGeneration",
+        "path": "frontend/src/components/Sidebar.jsx:30",
+        "route": "",
+        "originApp": "media-content-creative/music-generation"
       }
     ]
   },
@@ -4249,7 +4394,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:214",
+        "path": "server/routes/ai.js:219",
         "route": "/improve",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -4303,32 +4448,6 @@
         "sourceProject": "AIAdCopyCreativeGenerator",
         "path": "backend/src/routes/ai.js:490",
         "route": "/industry-benchmark",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      }
-    ]
-  },
-  {
-    "name": "Integrations Page",
-    "canonicalKey": "integrations",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/IntegrationsPage"
-    ],
-    "sourceProjects": [
-      "AIAdCopyCreativeGenerator"
-    ],
-    "consolidatedFromApps": [
-      "media-content-creative/marketing-copy-generator"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "frontend/src/pages/IntegrationsPage.jsx",
-        "route": "/IntegrationsPage",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -4388,7 +4507,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/index.js:44",
+        "path": "server/index.js:47",
         "route": "/t/click/:linkId",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -4414,7 +4533,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:316",
+        "path": "server/routes/ai.js:321",
         "route": "/list-dedupe",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -4469,6 +4588,7 @@
       "/Login",
       "/LoginPage",
       "/api/auth/login",
+      "/auth/login",
       "/login"
     ],
     "sourceProjects": [
@@ -4531,283 +4651,66 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIMusicGeneration",
+        "sourceProject": "AIBookPublishingPipeline",
+        "path": "backend/routes/auth.js:19",
+        "route": "/login",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIComicBookGenerator",
         "path": "server/routes/auth.js:9",
         "route": "/login",
-        "originApp": "media-content-creative/music-generation"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "page",
-        "sourceProject": "AIMusicGeneration",
-        "path": "client/src/pages/Login.js",
-        "route": "/Login",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMusicRightsRoyaltyTracker",
-        "path": "server/routes/auth.js:6",
+        "sourceProject": "AIComicBookGenerator",
+        "path": "client/src/App.jsx:148",
         "route": "/login",
-        "originApp": "media-content-creative/music-generation"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "page",
-        "sourceProject": "AIMusicRightsRoyaltyTracker",
-        "path": "client/src/pages/Login.js",
-        "route": "/Login",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMusicSchoolAcademyManager",
-        "path": "backend/src/routes/auth.js:9",
-        "route": "/login",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMusicSchoolAcademyManager",
-        "path": "frontend/src/App.jsx:119",
-        "route": "/login",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMusicSchoolAcademyManager",
-        "path": "frontend/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiImageGeneration",
-        "path": "backend/routes/auth.js:30",
-        "route": "/login",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiImageGeneration",
-        "path": "frontend/src/App.jsx:91",
-        "route": "/login",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiImageGeneration",
-        "path": "frontend/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVideoGeneration",
-        "path": "backend/routes/auth.js:7",
-        "route": "/login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVideoGeneration",
-        "path": "frontend/src/App.js:123",
-        "route": "/login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVideoGeneration",
-        "path": "frontend/src/pages/Login.js",
-        "route": "/Login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVideoIntelligence",
-        "path": "backend/server.js:135",
-        "route": "/api/auth/login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVideoIntelligence",
-        "path": "frontend/src/App.jsx:196",
-        "route": "/login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVideoIntelligence",
-        "path": "frontend/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVideoTestimonialCreator",
-        "path": "backend/server.js:166",
-        "route": "/api/auth/login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVideoTestimonialCreator",
-        "path": "frontend/src/App.js:2478",
-        "route": "/login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiVideoScriptContent",
-        "path": "backend/src/routes/auth.routes.ts:9",
-        "route": "/login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiVideoScriptContent",
-        "path": "frontend/src/App.tsx:87",
-        "route": "/login",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiVideoScriptContent",
-        "path": "frontend/src/pages/LoginPage.tsx",
-        "route": "/LoginPage",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIBrandVoiceConsistencyChecker",
-        "path": "server/routes/auth.js:18",
-        "route": "/login",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBrandVoiceConsistencyChecker",
-        "path": "client/src/App.jsx:29",
-        "route": "/login",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "sourceProject": "AIComicBookGenerator",
         "path": "client/src/pages/Login.jsx",
         "route": "/Login",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "api",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "server/routes/auth.js:6",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "backend/routes/auth.js:65",
         "route": "/login",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/pages/Login.js",
-        "route": "/Login",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AILogoBrandKitGenerator",
-        "path": "server/routes/auth.js:8",
-        "route": "/login",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiInteriorDesign",
-        "path": "backend/src/routes/auth.js:53",
-        "route": "/login",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiInteriorDesign",
-        "path": "frontend/src/App.jsx:4066",
-        "route": "/login",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "backend/src/routes/auth.js:71",
-        "route": "/login",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "frontend/src/App.jsx:42",
-        "route": "/login",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "frontend/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/auth.js:40",
-        "route": "/login",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/App.js:55",
-        "route": "/login",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AINewsletterGenerator",
-        "path": "client/src/pages/Login.js",
-        "route": "/Login",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISlideDeckGenerator",
-        "path": "backend/routes/auth.js:7",
-        "route": "/login",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISlideDeckGenerator",
-        "path": "frontend/src/App.js:322",
-        "route": "/login",
-        "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISlideDeckGenerator",
+        "sourceProject": "AIMemoryBookCreator",
         "path": "frontend/src/pages/Login.js",
         "route": "/Login",
-        "originApp": "media-content-creative/marketing-copy-generator"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "api",
-        "sourceProject": "AiMarketingCopyGenerator",
-        "path": "backend/src/routes/auth.js:10",
+        "sourceProject": "AIPodcastProducer",
+        "path": "backend/routes/auth.js:26",
         "route": "/login",
-        "originApp": "media-content-creative/marketing-copy-generator"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "page",
-        "sourceProject": "AiMarketingCopyGenerator",
-        "path": "frontend/src/App.js:1852",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/App.jsx:82",
         "route": "/login",
-        "originApp": "media-content-creative/marketing-copy-generator"
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "api",
@@ -4826,7 +4729,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPlagiarismAIContentDetector",
-        "path": "server/routes/auth.js:7",
+        "path": "server/routes/auth.js:8",
         "route": "/login",
         "originApp": "media-content-creative/content-studio"
       },
@@ -4840,7 +4743,7 @@
       {
         "kind": "api",
         "sourceProject": "AiContentStudio",
-        "path": "backend/src/routes/auth.js:56",
+        "path": "backend/src/routes/auth.js:52",
         "route": "/login",
         "originApp": "media-content-creative/content-studio"
       },
@@ -4860,120 +4763,8 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIPromptEngineeringStudio",
-        "path": "backend/routes/auth.js:8",
-        "route": "/login",
-        "originApp": "media-content-creative/voice-forge"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPromptEngineeringStudio",
-        "path": "frontend/src/App.js:119",
-        "route": "/login",
-        "originApp": "media-content-creative/voice-forge"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPromptEngineeringStudio",
-        "path": "frontend/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/voice-forge"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiSplitVideos",
-        "path": "backend/src/routes/auth.js:10",
-        "route": "/login",
-        "originApp": "media-content-creative/voice-forge"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiSplitVideos",
-        "path": "frontend/src/App.js:68",
-        "route": "/login",
-        "originApp": "media-content-creative/voice-forge"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiSplitVideos",
-        "path": "frontend/src/pages/LoginPage.jsx",
-        "route": "/LoginPage",
-        "originApp": "media-content-creative/voice-forge"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIBoardGameTTRPGGameMaster",
-        "path": "backend/src/routes/auth.js:45",
-        "route": "/login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBoardGameTTRPGGameMaster",
-        "path": "frontend/src/App.jsx:101",
-        "route": "/login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBoardGameTTRPGGameMaster",
-        "path": "frontend/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIGameAssetGenerator",
-        "path": "backend/routes/auth.js:27",
-        "route": "/login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGameAssetGenerator",
-        "path": "frontend/src/App.jsx:124",
-        "route": "/login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGameAssetGenerator",
-        "path": "frontend/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIGameBalancingPlaytestingAgent",
-        "path": "server/routes/auth.js:6",
-        "route": "/login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGameBalancingPlaytestingAgent",
-        "path": "client/src/App.jsx:289",
-        "route": "/login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGameBalancingPlaytestingAgent",
-        "path": "client/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "aIVoiceAgent",
-        "path": "src/app/(auth)/login/page.tsx",
-        "route": "/login",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIADAWebsiteAccessibilityRemediator",
-        "path": "server/routes/auth.js:75",
+        "path": "server/routes/auth.js:80",
         "route": "/login",
         "originApp": "media-content-creative/esports-performance-analyzer"
       },
@@ -5001,7 +4792,7 @@
       {
         "kind": "api",
         "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "backend/routes/auth.js:42",
+        "path": "backend/routes/auth.js:44",
         "route": "/login",
         "originApp": "media-content-creative/esports-performance-analyzer"
       },
@@ -5049,71 +4840,295 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIBookPublishingPipeline",
-        "path": "backend/routes/auth.js:5",
+        "sourceProject": "AIBoardGameTTRPGGameMaster",
+        "path": "backend/src/routes/auth.js:45",
         "route": "/login",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIComicBookGenerator",
-        "path": "server/routes/auth.js:8",
-        "route": "/login",
-        "originApp": "media-content-creative/comic-book-generator"
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
       },
       {
         "kind": "page",
-        "sourceProject": "AIComicBookGenerator",
-        "path": "client/src/App.jsx:148",
+        "sourceProject": "AIBoardGameTTRPGGameMaster",
+        "path": "frontend/src/App.jsx:101",
         "route": "/login",
-        "originApp": "media-content-creative/comic-book-generator"
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
       },
       {
         "kind": "page",
-        "sourceProject": "AIComicBookGenerator",
-        "path": "client/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "backend/routes/auth.js:64",
-        "route": "/login",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "frontend/src/pages/Login.js",
-        "route": "/Login",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPodcastProducer",
-        "path": "backend/routes/auth.js:22",
-        "route": "/login",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/App.jsx:82",
-        "route": "/login",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
+        "sourceProject": "AIBoardGameTTRPGGameMaster",
         "path": "frontend/src/pages/Login.jsx",
         "route": "/Login",
-        "originApp": "media-content-creative/comic-book-generator"
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIGameAssetGenerator",
+        "path": "backend/routes/auth.js:27",
+        "route": "/login",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGameAssetGenerator",
+        "path": "frontend/src/App.jsx:124",
+        "route": "/login",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGameAssetGenerator",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIGameBalancingPlaytestingAgent",
+        "path": "server/routes/auth.js:7",
+        "route": "/login",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGameBalancingPlaytestingAgent",
+        "path": "client/src/App.jsx:289",
+        "route": "/login",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGameBalancingPlaytestingAgent",
+        "path": "client/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIVoiceAgent",
+        "path": "src/app/(auth)/login/page.tsx",
+        "route": "/login",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "server/routes/auth.js:20",
+        "route": "/login",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/App.jsx:29",
+        "route": "/login",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "client/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "server/routes/auth.js:6",
+        "route": "/login",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "client/src/pages/Login.js",
+        "route": "/Login",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILogoBrandKitGenerator",
+        "path": "server/routes/auth.js:9",
+        "route": "/login",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiInteriorDesign",
+        "path": "backend/src/routes/auth.js:53",
+        "route": "/login",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiInteriorDesign",
+        "path": "frontend/src/App.jsx:4066",
+        "route": "/login",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/runtimeAcceptance.js:76",
+        "route": "/auth/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/src/routes/auth.js:69",
+        "route": "/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "frontend/src/App.jsx:42",
+        "route": "/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "server/routes/auth.js:41",
+        "route": "/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/App.js:55",
+        "route": "/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/Login.js",
+        "route": "/Login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "backend/routes/auth.js:8",
+        "route": "/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/App.js:322",
+        "route": "/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/Login.js",
+        "route": "/Login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "backend/src/routes/auth.js:10",
+        "route": "/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "frontend/src/App.js:1852",
+        "route": "/login",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMusicGeneration",
+        "path": "server/routes/auth.js:20",
+        "route": "/login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMusicGeneration",
+        "path": "client/src/pages/Login.js",
+        "route": "/Login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMusicRightsRoyaltyTracker",
+        "path": "server/routes/auth.js:11",
+        "route": "/login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMusicRightsRoyaltyTracker",
+        "path": "client/src/pages/Login.js",
+        "route": "/Login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMusicSchoolAcademyManager",
+        "path": "backend/src/routes/auth.js:9",
+        "route": "/login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMusicSchoolAcademyManager",
+        "path": "frontend/src/App.jsx:119",
+        "route": "/login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMusicSchoolAcademyManager",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiImageGeneration",
+        "path": "backend/governance/authRouter.js:9",
+        "route": "/login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiImageGeneration",
+        "path": "backend/routes/auth.js:30",
+        "route": "/login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiImageGeneration",
+        "path": "frontend/src/App.jsx:91",
+        "route": "/login",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiImageGeneration",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/music-generation"
       },
       {
         "kind": "api",
         "sourceProject": "AIMuseumCulturalInstitutionManager",
-        "path": "backend/server.js:93",
+        "path": "backend/server.js:22",
         "route": "/api/auth/login",
         "originApp": "media-content-creative/social-media-manager"
       },
@@ -5134,7 +5149,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsroomAssistant",
-        "path": "backend/src/routes/auth.js:8",
+        "path": "backend/src/routes/auth.js:9",
         "route": "/login",
         "originApp": "media-content-creative/social-media-manager"
       },
@@ -5148,7 +5163,7 @@
       {
         "kind": "api",
         "sourceProject": "AISocialMediaManager",
-        "path": "backend/src/routes/auth.js:6",
+        "path": "backend/src/routes/auth.js:7",
         "route": "/login",
         "originApp": "media-content-creative/social-media-manager"
       },
@@ -5169,7 +5184,7 @@
       {
         "kind": "api",
         "sourceProject": "AITheaterPerformingArtsManager",
-        "path": "backend/routes/auth.js:8",
+        "path": "backend/routes/auth.js:20",
         "route": "/login",
         "originApp": "media-content-creative/social-media-manager"
       },
@@ -5182,8 +5197,127 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIVideoGeneration",
+        "path": "backend/routes/auth.js:8",
+        "route": "/login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoGeneration",
+        "path": "frontend/src/App.js:123",
+        "route": "/login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoGeneration",
+        "path": "frontend/src/pages/Login.js",
+        "route": "/Login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVideoIntelligence",
+        "path": "backend/server.js:132",
+        "route": "/api/auth/login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoIntelligence",
+        "path": "frontend/src/App.jsx:196",
+        "route": "/login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoIntelligence",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVideoTestimonialCreator",
+        "path": "backend/routes/auth.js:44",
+        "route": "/login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoTestimonialCreator",
+        "path": "frontend/src/App.js:2478",
+        "route": "/login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiVideoScriptContent",
+        "path": "backend/src/routes/auth.routes.ts:9",
+        "route": "/login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiVideoScriptContent",
+        "path": "frontend/src/App.tsx:87",
+        "route": "/login",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiVideoScriptContent",
+        "path": "frontend/src/pages/LoginPage.tsx",
+        "route": "/LoginPage",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPromptEngineeringStudio",
+        "path": "backend/routes/auth.js:8",
+        "route": "/login",
+        "originApp": "media-content-creative/voice-forge"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPromptEngineeringStudio",
+        "path": "frontend/src/App.js:119",
+        "route": "/login",
+        "originApp": "media-content-creative/voice-forge"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPromptEngineeringStudio",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "media-content-creative/voice-forge"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiSplitVideos",
+        "path": "backend/src/routes/auth.js:10",
+        "route": "/login",
+        "originApp": "media-content-creative/voice-forge"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiSplitVideos",
+        "path": "frontend/src/App.js:68",
+        "route": "/login",
+        "originApp": "media-content-creative/voice-forge"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiSplitVideos",
+        "path": "frontend/src/pages/LoginPage.jsx",
+        "route": "/LoginPage",
+        "originApp": "media-content-creative/voice-forge"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIEventPlanner",
-        "path": "backend/server.js:135",
+        "path": "backend/server.js:120",
         "route": "/api/auth/login",
         "originApp": "media-content-creative/event-planner"
       },
@@ -5211,7 +5345,7 @@
       {
         "kind": "api",
         "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/auth.js:57",
+        "path": "server/routes/auth.js:58",
         "route": "/login",
         "originApp": "media-content-creative/event-planner"
       },
@@ -5232,7 +5366,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVenueManager",
-        "path": "server/routes/auth.js:8",
+        "path": "server/routes/auth.js:9",
         "route": "/login",
         "originApp": "media-content-creative/event-planner"
       },
@@ -5254,33 +5388,54 @@
     ],
     "routes": [
       "/api/auth/me",
+      "/auth/me",
       "/me"
     ],
     "sourceProjects": [
       "AIADAWebsiteAccessibilityRemediator",
       "AIAdCopyCreativeGenerator",
       "AIBoardGameTTRPGGameMaster",
+      "AIBookPublishingPipeline",
+      "AIBrandVoiceConsistencyChecker",
+      "AIComicBookGenerator",
       "AIContentRepurposingEngine",
       "AIEsportsPerformanceAnalyzer",
+      "AIEventPlanner",
       "AIGameAssetGenerator",
+      "AIGameBalancingPlaytestingAgent",
       "AIInfluencerManagementPlatform",
+      "AILocalizationTranslationAgency",
+      "AILogoBrandKitGenerator",
+      "AIMemoryBookCreator",
+      "AIMuseumCulturalInstitutionManager",
       "AIMusicGeneration",
+      "AIMusicRightsRoyaltyTracker",
       "AIMusicSchoolAcademyManager",
       "AINewsletterGenerator",
+      "AINewsroomAssistant",
       "AIPharmaTrialDesigner",
+      "AIPlagiarismAIContentDetector",
+      "AIPodcastProducer",
       "AIPromptEngineeringStudio",
       "AIRecommendationsforbroadcasters",
       "AISEOContentWriter",
       "AISlideDeckGenerator",
+      "AISocialMediaManager",
+      "AISportsAnalytics",
+      "AITheaterPerformingArtsManager",
       "AIVenueManager",
       "AIVideoGeneration",
       "AIVideoIntelligence",
+      "AIVideoTestimonialCreator",
       "AiContentStudio",
+      "AiImageGeneration",
       "AiInteriorDesign",
       "AiMarketingCopyGenerator",
-      "AiSplitVideos"
+      "AiSplitVideos",
+      "AiVideoScriptContent"
     ],
     "consolidatedFromApps": [
+      "media-content-creative/comic-book-generator",
       "media-content-creative/content-studio",
       "media-content-creative/esports-performance-analyzer",
       "media-content-creative/event-planner",
@@ -5288,37 +5443,136 @@
       "media-content-creative/logo-brand-kit-generator",
       "media-content-creative/marketing-copy-generator",
       "media-content-creative/music-generation",
+      "media-content-creative/social-media-manager",
       "media-content-creative/video-generation",
       "media-content-creative/voice-forge"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIMusicGeneration",
+        "sourceProject": "AIBookPublishingPipeline",
+        "path": "backend/routes/auth.js:56",
+        "route": "/me",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIComicBookGenerator",
+        "path": "server/routes/auth.js:28",
+        "route": "/me",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "backend/routes/auth.js:104",
+        "route": "/me",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPodcastProducer",
+        "path": "backend/routes/auth.js:42",
+        "route": "/me",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIContentRepurposingEngine",
+        "path": "backend/routes/auth.js:94",
+        "route": "/me",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPlagiarismAIContentDetector",
+        "path": "server/routes/auth.js:49",
+        "route": "/me",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISEOContentWriter",
+        "path": "server/routes/auth.js:53",
+        "route": "/me",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiContentStudio",
+        "path": "backend/src/routes/auth.js:103",
+        "route": "/me",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIADAWebsiteAccessibilityRemediator",
+        "path": "server/routes/auth.js:127",
+        "route": "/me",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEsportsPerformanceAnalyzer",
+        "path": "backend/routes/auth.js:60",
+        "route": "/me",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIInfluencerManagementPlatform",
+        "path": "backend/routes/auth.js:73",
+        "route": "/me",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPharmaTrialDesigner",
+        "path": "backend/routes/auth.js:45",
+        "route": "/me",
+        "originApp": "media-content-creative/esports-performance-analyzer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBoardGameTTRPGGameMaster",
+        "path": "backend/src/routes/auth.js:62",
+        "route": "/me",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIGameAssetGenerator",
+        "path": "backend/routes/auth.js:47",
+        "route": "/me",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIGameBalancingPlaytestingAgent",
+        "path": "server/routes/auth.js:40",
+        "route": "/me",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBrandVoiceConsistencyChecker",
+        "path": "server/routes/auth.js:46",
+        "route": "/me",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILocalizationTranslationAgency",
+        "path": "server/routes/auth.js:41",
+        "route": "/me",
+        "originApp": "media-content-creative/logo-brand-kit-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILogoBrandKitGenerator",
         "path": "server/routes/auth.js:38",
         "route": "/me",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMusicSchoolAcademyManager",
-        "path": "backend/src/routes/auth.js:46",
-        "route": "/me",
-        "originApp": "media-content-creative/music-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVideoGeneration",
-        "path": "backend/routes/auth.js:22",
-        "route": "/me",
-        "originApp": "media-content-creative/video-generation"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVideoIntelligence",
-        "path": "backend/server.js:150",
-        "route": "/api/auth/me",
-        "originApp": "media-content-creative/video-generation"
+        "originApp": "media-content-creative/logo-brand-kit-generator"
       },
       {
         "kind": "api",
@@ -5337,51 +5591,121 @@
       {
         "kind": "api",
         "sourceProject": "AIAdCopyCreativeGenerator",
-        "path": "backend/src/routes/auth.js:102",
+        "path": "backend/runtimeAcceptance.js:95",
+        "route": "/auth/me",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/src/routes/auth.js:100",
         "route": "/me",
         "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/auth.js:71",
+        "path": "server/routes/auth.js:72",
         "route": "/me",
         "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
         "kind": "api",
         "sourceProject": "AISlideDeckGenerator",
-        "path": "backend/routes/auth.js:20",
+        "path": "backend/routes/auth.js:21",
         "route": "/me",
         "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
         "kind": "api",
         "sourceProject": "AiMarketingCopyGenerator",
-        "path": "backend/src/routes/auth.js:85",
+        "path": "backend/src/routes/auth.js:86",
         "route": "/me",
         "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
         "kind": "api",
-        "sourceProject": "AIContentRepurposingEngine",
-        "path": "backend/routes/auth.js:94",
+        "sourceProject": "AIMusicGeneration",
+        "path": "server/routes/auth.js:54",
         "route": "/me",
-        "originApp": "media-content-creative/content-studio"
+        "originApp": "media-content-creative/music-generation"
       },
       {
         "kind": "api",
-        "sourceProject": "AISEOContentWriter",
-        "path": "server/routes/auth.js:53",
+        "sourceProject": "AIMusicRightsRoyaltyTracker",
+        "path": "server/routes/auth.js:34",
         "route": "/me",
-        "originApp": "media-content-creative/content-studio"
+        "originApp": "media-content-creative/music-generation"
       },
       {
         "kind": "api",
-        "sourceProject": "AiContentStudio",
-        "path": "backend/src/routes/auth.js:106",
+        "sourceProject": "AIMusicSchoolAcademyManager",
+        "path": "backend/src/routes/auth.js:47",
         "route": "/me",
-        "originApp": "media-content-creative/content-studio"
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiImageGeneration",
+        "path": "backend/governance/authRouter.js:18",
+        "route": "/me",
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMuseumCulturalInstitutionManager",
+        "path": "backend/server.js:23",
+        "route": "/api/auth/me",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AINewsroomAssistant",
+        "path": "backend/src/routes/auth.js:52",
+        "route": "/me",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISocialMediaManager",
+        "path": "backend/src/routes/auth.js:22",
+        "route": "/me",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITheaterPerformingArtsManager",
+        "path": "backend/routes/auth.js:70",
+        "route": "/me",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVideoGeneration",
+        "path": "backend/routes/auth.js:24",
+        "route": "/me",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVideoIntelligence",
+        "path": "backend/server.js:148",
+        "route": "/api/auth/me",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVideoTestimonialCreator",
+        "path": "backend/routes/auth.js:45",
+        "route": "/me",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiVideoScriptContent",
+        "path": "backend/src/routes/auth.routes.ts:15",
+        "route": "/me",
+        "originApp": "media-content-creative/video-generation"
       },
       {
         "kind": "api",
@@ -5399,57 +5723,29 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIBoardGameTTRPGGameMaster",
-        "path": "backend/src/routes/auth.js:62",
-        "route": "/me",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIGameAssetGenerator",
-        "path": "backend/routes/auth.js:47",
-        "route": "/me",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIADAWebsiteAccessibilityRemediator",
-        "path": "server/routes/auth.js:122",
-        "route": "/me",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIEsportsPerformanceAnalyzer",
-        "path": "backend/routes/auth.js:60",
-        "route": "/me",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "backend/routes/auth.js:71",
-        "route": "/me",
-        "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPharmaTrialDesigner",
-        "path": "backend/routes/auth.js:45",
-        "route": "/me",
-        "originApp": "media-content-creative/esports-performance-analyzer"
+        "sourceProject": "AIEventPlanner",
+        "path": "backend/server.js:134",
+        "route": "/api/auth/me",
+        "originApp": "media-content-creative/event-planner"
       },
       {
         "kind": "api",
         "sourceProject": "AIRecommendationsforbroadcasters",
-        "path": "backend/routes/auth.js:38",
+        "path": "backend/routes/auth.js:39",
+        "route": "/me",
+        "originApp": "media-content-creative/event-planner"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISportsAnalytics",
+        "path": "server/routes/auth.js:201",
         "route": "/me",
         "originApp": "media-content-creative/event-planner"
       },
       {
         "kind": "api",
         "sourceProject": "AIVenueManager",
-        "path": "server/routes/auth.js:30",
+        "path": "server/routes/auth.js:32",
         "route": "/me",
         "originApp": "media-content-creative/event-planner"
       }
@@ -5477,6 +5773,20 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AiContentStudio",
+        "path": "frontend/src/App.jsx:85",
+        "route": "newsletters",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiContentStudio",
+        "path": "frontend/src/components/Layout.jsx:20",
+        "route": "/newsletters",
+        "originApp": "media-content-creative/content-studio"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AINewsletterGenerator",
@@ -5511,20 +5821,6 @@
         "path": "client/src/pages/Newsletters.js",
         "route": "/Newsletters",
         "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiContentStudio",
-        "path": "frontend/src/App.jsx:85",
-        "route": "newsletters",
-        "originApp": "media-content-creative/content-studio"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiContentStudio",
-        "path": "frontend/src/components/Layout.jsx:20",
-        "route": "/newsletters",
-        "originApp": "media-content-creative/content-studio"
       }
     ]
   },
@@ -5683,6 +5979,13 @@
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "AISEOContentWriter",
+        "path": "server/routes/api.js:548",
+        "route": "/ai/product-descriptions",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AiMarketingCopyGenerator",
         "path": "backend/src/routes/ai.js:168",
         "route": "/product-description",
@@ -5694,13 +5997,32 @@
         "path": "frontend/src/App.js:349",
         "route": "/product-descriptions",
         "originApp": "media-content-creative/marketing-copy-generator"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Providers",
+    "canonicalKey": "provider",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/providers"
+    ],
+    "sourceProjects": [
+      "AIAdCopyCreativeGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AISEOContentWriter",
-        "path": "server/routes/api.js:548",
-        "route": "/ai/product-descriptions",
-        "originApp": "media-content-creative/content-studio"
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/src/routes/governedWorkflow.js:33",
+        "route": "/providers",
+        "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
   },
@@ -5724,7 +6046,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:455",
+        "path": "server/routes/ai.js:460",
         "route": "/realtime-subscriber-intel",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -5755,13 +6077,6 @@
       "media-content-creative/video-generation"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIVideoIntelligence",
-        "path": "backend/server.js:431",
-        "route": "/api/firmware/schedule",
-        "originApp": "media-content-creative/video-generation"
-      },
       {
         "kind": "navigation",
         "sourceProject": "AINewsletterGenerator",
@@ -5796,6 +6111,13 @@
         "path": "client/src/pages/Schedules.js",
         "route": "/Schedules",
         "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVideoIntelligence",
+        "path": "backend/server.js:433",
+        "route": "/api/firmware/schedule",
+        "originApp": "media-content-creative/video-generation"
       }
     ]
   },
@@ -5845,7 +6167,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:236",
+        "path": "server/routes/ai.js:241",
         "route": "/segment-optimize",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -5937,7 +6259,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:253",
+        "path": "server/routes/ai.js:258",
         "route": "/send-time-optimize",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -6047,17 +6369,24 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIMusicGeneration",
-        "path": "server/routes/compositions.js:90",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "backend/routes/memoryBooks.js:182",
         "route": "/:id/share",
-        "originApp": "media-content-creative/music-generation"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "api",
-        "sourceProject": "AiImageGeneration",
-        "path": "backend/routes/integrations.js:39",
-        "route": "/social/share",
-        "originApp": "media-content-creative/music-generation"
+        "sourceProject": "AIGameAssetGenerator",
+        "path": "backend/routes/assetComments.js:76",
+        "route": "/:assetId/shares",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIGameAssetGenerator",
+        "path": "backend/routes/assetComments.js:86",
+        "route": "/:assetId/shares",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
       },
       {
         "kind": "api",
@@ -6082,24 +6411,17 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIGameAssetGenerator",
-        "path": "backend/routes/assetComments.js:76",
-        "route": "/:assetId/shares",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIGameAssetGenerator",
-        "path": "backend/routes/assetComments.js:86",
-        "route": "/:assetId/shares",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "backend/routes/memoryBooks.js:182",
+        "sourceProject": "AIMusicGeneration",
+        "path": "server/routes/compositions.js:90",
         "route": "/:id/share",
-        "originApp": "media-content-creative/comic-book-generator"
+        "originApp": "media-content-creative/music-generation"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiImageGeneration",
+        "path": "backend/routes/integrations.js:39",
+        "route": "/social/share",
+        "originApp": "media-content-creative/music-generation"
       }
     ]
   },
@@ -6164,7 +6486,7 @@
   },
   {
     "name": "Speaker Notes Expand",
-    "canonicalKey": "expand notes speaker",
+    "canonicalKey": "expand note speaker",
     "aliases": [],
     "kinds": [
       "api"
@@ -6241,7 +6563,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:290",
+        "path": "server/routes/ai.js:295",
         "route": "/subscriber-prediction",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -6323,8 +6645,34 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:166",
+        "path": "server/routes/ai.js:171",
         "route": "/suggest-images",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Sync Events",
+    "canonicalKey": "event sync",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/sync-events"
+    ],
+    "sourceProjects": [
+      "AIAdCopyCreativeGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/src/routes/governedWorkflow.js:159",
+        "route": "/:id/sync-events",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -6462,15 +6810,16 @@
   {
     "name": "Templates",
     "canonicalKey": "template",
-    "aliases": [],
+    "aliases": [
+      "Templates Page"
+    ],
     "kinds": [
-      "api",
       "navigation",
       "page"
     ],
     "routes": [
       "/Templates",
-      "/api/templates",
+      "/TemplatesPage",
       "/templates",
       "templates"
     ],
@@ -6481,7 +6830,6 @@
       "AISlideDeckGenerator",
       "AISocialMediaManager",
       "AIVideoGeneration",
-      "AIVideoTestimonialCreator",
       "AiSplitVideos"
     ],
     "consolidatedFromApps": [
@@ -6493,39 +6841,53 @@
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "AIVideoGeneration",
-        "path": "frontend/src/App.js:128",
-        "route": "/templates",
-        "originApp": "media-content-creative/video-generation"
+        "kind": "navigation",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "frontend/src/components/Sidebar.js:25",
+        "route": "",
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "page",
-        "sourceProject": "AIVideoGeneration",
-        "path": "frontend/src/App.js:55",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "frontend/src/App.js:97",
         "route": "/templates",
-        "originApp": "media-content-creative/video-generation"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "page",
-        "sourceProject": "AIVideoGeneration",
-        "path": "frontend/src/pages/Dashboard.js:10",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "frontend/src/pages/Dashboard.js:58",
         "route": "/templates",
-        "originApp": "media-content-creative/video-generation"
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
-        "kind": "api",
-        "sourceProject": "AIVideoTestimonialCreator",
-        "path": "backend/server.js:361",
-        "route": "/api/templates",
-        "originApp": "media-content-creative/video-generation"
+        "kind": "page",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "frontend/src/pages/Templates.js",
+        "route": "/Templates",
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
-        "kind": "api",
-        "sourceProject": "AIVideoTestimonialCreator",
-        "path": "backend/server.js:379",
-        "route": "/api/templates",
-        "originApp": "media-content-creative/video-generation"
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/App.jsx:95",
+        "route": "templates",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/components/Layout.jsx:11",
+        "route": "/templates",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/pages/Dashboard.jsx:16",
+        "route": "/templates",
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "navigation",
@@ -6578,6 +6940,48 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AISocialMediaManager",
+        "path": "frontend/src/App.jsx:67",
+        "route": "templates",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISocialMediaManager",
+        "path": "frontend/src/pages/Templates.jsx",
+        "route": "/Templates",
+        "originApp": "media-content-creative/social-media-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoGeneration",
+        "path": "frontend/src/App.js:128",
+        "route": "/templates",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoGeneration",
+        "path": "frontend/src/App.js:55",
+        "route": "/templates",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoGeneration",
+        "path": "frontend/src/pages/Dashboard.js:10",
+        "route": "/templates",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVideoGeneration",
+        "path": "frontend/src/pages/TemplatesPage.js",
+        "route": "/TemplatesPage",
+        "originApp": "media-content-creative/video-generation"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AiSplitVideos",
         "path": "frontend/src/App.js:78",
         "route": "/templates",
@@ -6605,67 +7009,11 @@
         "originApp": "media-content-creative/voice-forge"
       },
       {
-        "kind": "navigation",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "frontend/src/components/Sidebar.js:25",
-        "route": "",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
         "kind": "page",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "frontend/src/App.js:97",
-        "route": "/templates",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "frontend/src/pages/Dashboard.js:59",
-        "route": "/templates",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "frontend/src/pages/Templates.js",
-        "route": "/Templates",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/App.jsx:95",
-        "route": "templates",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/components/Layout.jsx:11",
-        "route": "/templates",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/pages/Dashboard.jsx:16",
-        "route": "/templates",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/App.jsx:67",
-        "route": "templates",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/pages/Templates.jsx",
-        "route": "/Templates",
-        "originApp": "media-content-creative/social-media-manager"
+        "sourceProject": "AiSplitVideos",
+        "path": "frontend/src/pages/TemplatesPage.jsx",
+        "route": "/TemplatesPage",
+        "originApp": "media-content-creative/voice-forge"
       }
     ]
   },
@@ -6692,6 +7040,20 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "backend/routes/customViews.js:282",
+        "route": "/themes",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMemoryBookCreator",
+        "path": "backend/routes/customViews.js:296",
+        "route": "/themes",
+        "originApp": "media-content-creative/comic-book-generator"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AINewsletterGenerator",
@@ -6740,20 +7102,6 @@
         "path": "frontend/src/pages/Dashboard.js:10",
         "route": "/themes",
         "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "backend/routes/customViews.js:282",
-        "route": "/themes",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMemoryBookCreator",
-        "path": "backend/routes/customViews.js:296",
-        "route": "/themes",
-        "originApp": "media-content-creative/comic-book-generator"
       }
     ]
   },
@@ -6812,7 +7160,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/index.js:20",
+        "path": "server/index.js:23",
         "route": "/t/open/:trackingId.gif",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
@@ -6892,6 +7240,13 @@
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "AIBoardGameTTRPGGameMaster",
+        "path": "backend/src/routes/boardgames.js:193",
+        "route": "/:id/ai/variants",
+        "originApp": "media-content-creative/game-balancing-playtesting-agent"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIAdCopyCreativeGenerator",
         "path": "backend/src/routes/customViews.js:41",
         "route": "/variants",
@@ -6903,13 +7258,6 @@
         "path": "backend/src/routes/customViews.js:66",
         "route": "/variants",
         "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIBoardGameTTRPGGameMaster",
-        "path": "backend/src/routes/boardgames.js:193",
-        "route": "/:id/ai/variants",
-        "originApp": "media-content-creative/game-balancing-playtesting-agent"
       }
     ]
   },
@@ -6933,7 +7281,7 @@
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
-        "path": "server/routes/ai.js:408",
+        "path": "server/routes/ai.js:413",
         "route": "/vertical-template",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
