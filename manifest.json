@@ -11,12 +11,12 @@
     "AISlideDeckGenerator",
     "AiMarketingCopyGenerator"
   ],
-  "featureCount": 163,
-  "candidateFeatureCount": 245,
-  "eliminatedSimilarFeatures": 82,
-  "evidenceCount": 556,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "featureCount": 178,
+  "candidateFeatureCount": 256,
+  "eliminatedSimilarFeatures": 78,
+  "evidenceCount": 591,
+  "aiPageCount": 32,
+  "sourceAIPageCount": 32,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 37,
     "seededRows": 555
   },
-  "visibleFeatureCount": 31,
+  "visibleFeatureCount": 59,
   "featureVisibilityMode": "seeded-or-ai"
 }

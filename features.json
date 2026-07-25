@@ -242,10 +242,12 @@
     "canonicalKey": "adjust tone",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
-      "/adjust-tone"
+      "/adjust-tone",
+      "/ai-tools?tool=tone"
     ],
     "sourceProjects": [
       "AINewsletterGenerator"
@@ -254,6 +256,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AITools.js:34",
+        "route": "/ai-tools?tool=tone",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
@@ -294,7 +303,6 @@
     "canonicalKey": "ai history",
     "aliases": [],
     "kinds": [
-      "api",
       "navigation",
       "page"
     ],
@@ -305,13 +313,11 @@
     "sourceProjects": [
       "AILocalizationTranslationAgency",
       "AINewsletterGenerator",
-      "AINewsroomAssistant",
-      "AiImageGeneration"
+      "AINewsroomAssistant"
     ],
     "consolidatedFromApps": [
       "media-content-creative/logo-brand-kit-generator",
       "media-content-creative/marketing-copy-generator",
-      "media-content-creative/music-generation",
       "media-content-creative/social-media-manager"
     ],
     "evidence": [
@@ -363,13 +369,6 @@
         "path": "client/src/pages/AIHistory.js",
         "route": "/AIHistory",
         "originApp": "media-content-creative/marketing-copy-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiImageGeneration",
-        "path": "backend/routes/exportData.js:44",
-        "route": "/ai-history",
-        "originApp": "media-content-creative/music-generation"
       },
       {
         "kind": "page",
@@ -1001,36 +1000,24 @@
   {
     "name": "Audience Sentiment",
     "canonicalKey": "audience sentiment",
-    "aliases": [
-      "Audience Sentiment Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/AudienceSentimentPage",
+      "/ai-tools?tool=audience-sentiment",
       "/audience-sentiment"
     ],
     "sourceProjects": [
       "AIAdCopyCreativeGenerator",
-      "AIPodcastProducer",
-      "AiMarketingCopyGenerator",
-      "AiVideoScriptContent"
+      "AiMarketingCopyGenerator"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/comic-book-generator",
-      "media-content-creative/marketing-copy-generator",
-      "media-content-creative/video-generation"
+      "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIPodcastProducer",
-        "path": "frontend/src/pages/AudienceSentimentPage.jsx",
-        "route": "/AudienceSentimentPage",
-        "originApp": "media-content-creative/comic-book-generator"
-      },
       {
         "kind": "api",
         "sourceProject": "AIAdCopyCreativeGenerator",
@@ -1053,11 +1040,52 @@
         "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
+        "kind": "ai-page",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "frontend/src/AIToolsPage.js:42",
+        "route": "/ai-tools?tool=audience-sentiment",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
         "kind": "api",
         "sourceProject": "AiMarketingCopyGenerator",
         "path": "backend/src/routes/ai.js:677",
         "route": "/audience-sentiment",
         "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Audience Sentiment Page",
+    "canonicalKey": "audience sentiment",
+    "aliases": [
+      "Audience Sentiment"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/AudienceSentimentPage",
+      "/audience-sentiment"
+    ],
+    "sourceProjects": [
+      "AIAdCopyCreativeGenerator",
+      "AIPodcastProducer",
+      "AiVideoScriptContent"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/comic-book-generator",
+      "media-content-creative/marketing-copy-generator",
+      "media-content-creative/video-generation"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPodcastProducer",
+        "path": "frontend/src/pages/AudienceSentimentPage.jsx",
+        "route": "/AudienceSentimentPage",
+        "originApp": "media-content-creative/comic-book-generator"
       },
       {
         "kind": "page",
@@ -1080,9 +1108,11 @@
     "canonicalKey": "batch content variant",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-optimization?tool=batch-content-variants",
       "/batch-content-variants"
     ],
     "sourceProjects": [
@@ -1092,6 +1122,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:90",
+        "route": "/ai-optimization?tool=batch-content-variants",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
@@ -1241,30 +1278,70 @@
     ]
   },
   {
-    "name": "Brand Voice Analyzer",
-    "canonicalKey": "analyzer brand voice",
+    "name": "Brand Voice",
+    "canonicalKey": "brand voice",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/brand-voice-analyzer"
+      "/brand-voice"
     ],
     "sourceProjects": [
-      "AILogoBrandKitGenerator",
-      "AiMarketingCopyGenerator"
+      "AIAdCopyCreativeGenerator"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/logo-brand-kit-generator",
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AILogoBrandKitGenerator",
-        "path": "server/routes/ai.js:51",
-        "route": "/brand-voice-analyzer",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/src/routes/customViews.js:314",
+        "route": "/brand-voice",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/src/routes/customViews.js:335",
+        "route": "/brand-voice",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAdCopyCreativeGenerator",
+        "path": "backend/src/routes/customViews.js:364",
+        "route": "/brand-voice",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Brand Voice Analyzer",
+    "canonicalKey": "analyzer brand voice",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-tools?tool=brand-voice-analyzer",
+      "/brand-voice-analyzer"
+    ],
+    "sourceProjects": [
+      "AiMarketingCopyGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "frontend/src/AIToolsPage.js:17",
+        "route": "/ai-tools?tool=brand-voice-analyzer",
+        "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
         "kind": "api",
@@ -1322,6 +1399,32 @@
         "sourceProject": "AIAdCopyCreativeGenerator",
         "path": "frontend/src/pages/BrandVoiceCheckPage.jsx",
         "route": "/BrandVoiceCheckPage",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Campaign Orchestrator",
+    "canonicalKey": "campaign orchestrator",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-optimization?tool=agentic-campaign-orchestrate"
+    ],
+    "sourceProjects": [
+      "AINewsletterGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:75",
+        "route": "/ai-optimization?tool=agentic-campaign-orchestrate",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -1668,13 +1771,41 @@
     ]
   },
   {
+    "name": "Chart Advisor",
+    "canonicalKey": "advisor chart",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-chat?tool=chart"
+    ],
+    "sourceProjects": [
+      "AISlideDeckGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:44",
+        "route": "/ai-chat?tool=chart",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
     "name": "Churn Detection",
     "canonicalKey": "churn detection",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-optimization?tool=churn-detection",
       "/churn-detection"
     ],
     "sourceProjects": [
@@ -1684,6 +1815,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:35",
+        "route": "/ai-optimization?tool=churn-detection",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
@@ -1766,9 +1904,11 @@
     "canonicalKey": "comparison competitor",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=competitor-comparison",
       "/competitor-comparison"
     ],
     "sourceProjects": [
@@ -1778,6 +1918,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiMarketingCopyGenerator",
+        "path": "frontend/src/AIToolsPage.js:29",
+        "route": "/ai-tools?tool=competitor-comparison",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AiMarketingCopyGenerator",
@@ -1899,9 +2046,11 @@
     "canonicalKey": "content feedback quality",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=content-quality-feedback",
       "/content-quality-feedback"
     ],
     "sourceProjects": [
@@ -1911,6 +2060,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/NewAIToolsPage.js:41",
+        "route": "/ai-tools?tool=content-quality-feedback",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AISlideDeckGenerator",
@@ -2094,13 +2250,41 @@
     ]
   },
   {
+    "name": "Deck Pipeline",
+    "canonicalKey": "deck pipeline",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-chat?tool=pipeline"
+    ],
+    "sourceProjects": [
+      "AISlideDeckGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:8",
+        "route": "/ai-chat?tool=pipeline",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
     "name": "Design Consistency Check",
     "canonicalKey": "check consistency design",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=design-consistency-check",
       "/design-consistency-check"
     ],
     "sourceProjects": [
@@ -2110,6 +2294,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/NewAIToolsPage.js:30",
+        "route": "/ai-tools?tool=design-consistency-check",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AISlideDeckGenerator",
@@ -2124,9 +2315,11 @@
     "canonicalKey": "design feedback",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-chat?tool=feedback",
       "/design-feedback"
     ],
     "sourceProjects": [
@@ -2136,6 +2329,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:50",
+        "route": "/ai-chat?tool=feedback",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AISlideDeckGenerator",
@@ -2206,9 +2406,11 @@
     "canonicalKey": "block content dynamic",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-optimization?tool=dynamic-content-blocks",
       "/dynamic-content-blocks"
     ],
     "sourceProjects": [
@@ -2218,6 +2420,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:119",
+        "route": "/ai-optimization?tool=dynamic-content-blocks",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
@@ -2337,6 +2546,41 @@
         "sourceProject": "AiMarketingCopyGenerator",
         "path": "frontend/src/App.js:347",
         "route": "/email-campaigns",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Evaluate",
+    "canonicalKey": "evaluate",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/evaluate"
+    ],
+    "sourceProjects": [
+      "AIPlagiarismAIContentDetector",
+      "AISlideDeckGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/content-studio",
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPlagiarismAIContentDetector",
+        "path": "server/routes/integrityScores.js:56",
+        "route": "/:id/evaluate",
+        "originApp": "media-content-creative/content-studio"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "backend/routes/deckWorkflow.js:16",
+        "route": "/:id/evaluate",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -2466,10 +2710,12 @@
     "canonicalKey": "export pptx",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
-      "/:id/export-pptx"
+      "/:id/export-pptx",
+      "/ai-chat?tool=export"
     ],
     "sourceProjects": [
       "AISlideDeckGenerator"
@@ -2478,6 +2724,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:55",
+        "route": "/ai-chat?tool=export",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AISlideDeckGenerator",
@@ -4058,26 +4311,26 @@
     "canonicalKey": "content generate",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=generate",
       "/generate-content"
     ],
     "sourceProjects": [
-      "AIInfluencerManagementPlatform",
       "AINewsletterGenerator"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/esports-performance-analyzer",
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIInfluencerManagementPlatform",
-        "path": "backend/routes/ai.js:71",
-        "route": "/generate-content",
-        "originApp": "media-content-creative/esports-performance-analyzer"
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AITools.js:7",
+        "route": "/ai-tools?tool=generate",
+        "originApp": "media-content-creative/marketing-copy-generator"
       },
       {
         "kind": "api",
@@ -4141,6 +4394,32 @@
     ]
   },
   {
+    "name": "Generate Deck Text",
+    "canonicalKey": "deck generate text",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-chat?tool=deck"
+    ],
+    "sourceProjects": [
+      "AISlideDeckGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:16",
+        "route": "/ai-chat?tool=deck",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
     "name": "Generate Notes",
     "canonicalKey": "generate note",
     "aliases": [],
@@ -4171,9 +4450,11 @@
     "canonicalKey": "generate slide",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-chat?tool=slide",
       "/generate-slide"
     ],
     "sourceProjects": [
@@ -4183,6 +4464,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:24",
+        "route": "/ai-chat?tool=slide",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AISlideDeckGenerator",
@@ -4214,6 +4502,32 @@
         "sourceProject": "AINewsletterGenerator",
         "path": "server/routes/ai.js:123",
         "route": "/generate-subject",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Generate Subject Lines",
+    "canonicalKey": "generate line subject",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools?tool=subject-lines"
+    ],
+    "sourceProjects": [
+      "AINewsletterGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AITools.js:21",
+        "route": "/ai-tools?tool=subject-lines",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -4405,18 +4719,36 @@
     "canonicalKey": "content improve",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-chat?tool=improve",
+      "/ai-tools?tool=improve",
       "/improve-content"
     ],
     "sourceProjects": [
+      "AINewsletterGenerator",
       "AISlideDeckGenerator"
     ],
     "consolidatedFromApps": [
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AITools.js:73",
+        "route": "/ai-tools?tool=improve",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:39",
+        "route": "/ai-chat?tool=improve",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AISlideDeckGenerator",
@@ -4535,6 +4867,32 @@
         "sourceProject": "AINewsletterGenerator",
         "path": "server/routes/ai.js:321",
         "route": "/list-dedupe",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "List Import Dedupe",
+    "canonicalKey": "dedupe import",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-optimization?tool=list-dedupe"
+    ],
+    "sourceProjects": [
+      "AINewsletterGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:62",
+        "route": "/ai-optimization?tool=list-dedupe",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -6031,9 +6389,11 @@
     "canonicalKey": "intel realtime subscriber",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-optimization?tool=realtime-subscriber-intel",
       "/realtime-subscriber-intel"
     ],
     "sourceProjects": [
@@ -6043,6 +6403,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:132",
+        "route": "/ai-optimization?tool=realtime-subscriber-intel",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
@@ -6174,6 +6541,32 @@
     ]
   },
   {
+    "name": "Segment Optimizer",
+    "canonicalKey": "optimizer segment",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-optimization?tool=segment-optimize"
+    ],
+    "sourceProjects": [
+      "AINewsletterGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:7",
+        "route": "/ai-optimization?tool=segment-optimize",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
     "name": "Segments",
     "canonicalKey": "segment",
     "aliases": [],
@@ -6266,6 +6659,32 @@
     ]
   },
   {
+    "name": "Send Time Optimizer",
+    "canonicalKey": "optimizer send time",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-optimization?tool=send-time-optimize"
+    ],
+    "sourceProjects": [
+      "AINewsletterGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:21",
+        "route": "/ai-optimization?tool=send-time-optimize",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
     "name": "Seo Content",
     "canonicalKey": "content seo",
     "aliases": [],
@@ -6330,6 +6749,32 @@
         "sourceProject": "AiMarketingCopyGenerator",
         "path": "frontend/src/App.js:356",
         "route": "/seo-optimizations",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Share Collaborate",
+    "canonicalKey": "collaborate share",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-chat?tool=collaborate"
+    ],
+    "sourceProjects": [
+      "AISlideDeckGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:57",
+        "route": "/ai-chat?tool=collaborate",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -6485,13 +6930,41 @@
     ]
   },
   {
+    "name": "Speaker Notes",
+    "canonicalKey": "note speaker",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-chat?tool=notes"
+    ],
+    "sourceProjects": [
+      "AISlideDeckGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/AIChatPage.js:33",
+        "route": "/ai-chat?tool=notes",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
     "name": "Speaker Notes Expand",
     "canonicalKey": "expand note speaker",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=speaker-notes-expand",
       "/speaker-notes-expand"
     ],
     "sourceProjects": [
@@ -6501,6 +6974,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/NewAIToolsPage.js:19",
+        "route": "/ai-tools?tool=speaker-notes-expand",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AISlideDeckGenerator",
@@ -6548,9 +7028,11 @@
     "canonicalKey": "prediction subscriber",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-optimization?tool=subscriber-prediction",
       "/subscriber-prediction"
     ],
     "sourceProjects": [
@@ -6560,6 +7042,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:48",
+        "route": "/ai-optimization?tool=subscriber-prediction",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
@@ -6630,9 +7119,11 @@
     "canonicalKey": "image suggest",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=images",
       "/suggest-images"
     ],
     "sourceProjects": [
@@ -6643,10 +7134,52 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AITools.js:47",
+        "route": "/ai-tools?tool=images",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
         "path": "server/routes/ai.js:171",
         "route": "/suggest-images",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Summarize",
+    "canonicalKey": "summarize",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-tools?tool=summarize",
+      "/summarize"
+    ],
+    "sourceProjects": [
+      "AINewsletterGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AITools.js:60",
+        "route": "/ai-tools?tool=summarize",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "server/routes/ai.js:197",
+        "route": "/summarize",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -6777,6 +7310,32 @@
         "sourceProject": "AISlideDeckGenerator",
         "path": "backend/routes/ai.js:401",
         "route": "/template-recommend",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      }
+    ]
+  },
+  {
+    "name": "Template Recommender",
+    "canonicalKey": "recommender template",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-tools?tool=template-recommend"
+    ],
+    "sourceProjects": [
+      "AISlideDeckGenerator"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/marketing-copy-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISlideDeckGenerator",
+        "path": "frontend/src/pages/NewAIToolsPage.js:7",
+        "route": "/ai-tools?tool=template-recommend",
         "originApp": "media-content-creative/marketing-copy-generator"
       }
     ]
@@ -7266,9 +7825,11 @@
     "canonicalKey": "template vertical",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-optimization?tool=vertical-template",
       "/vertical-template"
     ],
     "sourceProjects": [
@@ -7278,6 +7839,13 @@
       "media-content-creative/marketing-copy-generator"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AINewsletterGenerator",
+        "path": "client/src/pages/AIOptimization.js:105",
+        "route": "/ai-optimization?tool=vertical-template",
+        "originApp": "media-content-creative/marketing-copy-generator"
+      },
       {
         "kind": "api",
         "sourceProject": "AINewsletterGenerator",
