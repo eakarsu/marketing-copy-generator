@@ -3,7 +3,7 @@
 Industry: **Media, Content & Creative**  
 Specialization: **Marketing Copy Generator**
 
-This standalone application consolidates source-backed capabilities into 178 optimized features, including 59 visible data-backed or AI-enabled views. Its public demo SQLite database contains 555 sanitized source rows across 37 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 178 optimized features, including all 178 source-backed feature views. Its public demo SQLite database contains 555 sanitized source rows across 37 imported tables and 120 operational workflow records.
 
 ## Run locally
 
